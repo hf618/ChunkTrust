@@ -1,0 +1,5046 @@
+{
+  "schema_version": 1,
+  "record_type": "paper_reported_aggregate",
+  "source": {
+    "filename": "21142_ChunkTrust_Adapting_Exec.pdf",
+    "sha256": "19d3e92d9c19ba55a8b445d4bb1f02087e91ebce5892704704f34d4e5c9f5401",
+    "authority": "User-designated manuscript; main-text results take precedence.",
+    "upstream_commit": "a9fd57412b3a19a0728cd726b0558dd89395fb84"
+  },
+  "notes": [
+    "Values are transcribed from manuscript tables/figure labels at printed precision.",
+    "These are aggregate references, not episode records or a new benchmark rerun.",
+    "Runtime and success cohorts are kept separate where the manuscript separates them."
+  ],
+  "tables": {
+    "table1": {
+      "page": 6,
+      "rows": [
+        {
+          "benchmark": "RoboTwin2.0",
+          "policy": "pi0.5",
+          "task_count": 50,
+          "training_recipe": "multitask",
+          "base_sr_percent": 56.7,
+          "ahs_sr_percent": 63.5,
+          "delta_pp": 6.8
+        },
+        {
+          "benchmark": "RoboTwin2.0",
+          "policy": "pi0",
+          "task_count": 8,
+          "training_recipe": "task_specific",
+          "base_sr_percent": 18.19,
+          "ahs_sr_percent": 21.38,
+          "delta_pp": 3.19
+        },
+        {
+          "benchmark": "RoboTwin2.0",
+          "policy": "pi0.5",
+          "task_count": 8,
+          "training_recipe": "task_specific",
+          "base_sr_percent": 29.63,
+          "ahs_sr_percent": 36.25,
+          "delta_pp": 6.63
+        },
+        {
+          "benchmark": "RoboTwin2.0",
+          "policy": "Fast-WAM",
+          "task_count": 8,
+          "training_recipe": "multitask",
+          "base_sr_percent": 86.81,
+          "ahs_sr_percent": 88.13,
+          "delta_pp": 1.31
+        },
+        {
+          "benchmark": "RoboCasa GR1 Tabletop",
+          "policy": "pi0.5",
+          "task_count": 24,
+          "training_recipe": "multitask",
+          "base_sr_percent": 40.08,
+          "ahs_sr_percent": 42.5,
+          "delta_pp": 2.42
+        },
+        {
+          "benchmark": "RoboCasa GR1 Tabletop",
+          "policy": "GR00T N1.5",
+          "task_count": 24,
+          "training_recipe": "zero_shot",
+          "base_sr_percent": 43.25,
+          "ahs_sr_percent": 44.92,
+          "delta_pp": 1.67
+        },
+        {
+          "benchmark": "RoboCasa GR1 Tabletop",
+          "policy": "GR00T N1.6",
+          "task_count": 24,
+          "training_recipe": "zero_shot",
+          "base_sr_percent": 47.61,
+          "ahs_sr_percent": 51.42,
+          "delta_pp": 3.8
+        },
+        {
+          "benchmark": "RoboCasa GR1 Tabletop",
+          "policy": "Qwen3GR00T",
+          "task_count": 24,
+          "training_recipe": "multitask",
+          "base_sr_percent": 47.83,
+          "ahs_sr_percent": 57.5,
+          "delta_pp": 9.67
+        }
+      ]
+    },
+    "table2a": {
+      "page": 7,
+      "rows": [
+        {
+          "task": "blocks_ranking_rgb",
+          "policy": "pi0",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 19.0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "policy": "pi0",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 0.0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "policy": "pi0",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 28.0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "policy": "pi0",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 1.0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "policy": "pi0",
+          "method": "ahs_qha",
+          "setting": "easy",
+          "sr_percent": 31.0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "policy": "pi0",
+          "method": "ahs_qha",
+          "setting": "hard",
+          "sr_percent": 5.0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "policy": "pi0.5",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 36.0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "policy": "pi0.5",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 20.0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 48.0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 29.0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "policy": "pi0.5",
+          "method": "ahs_qha",
+          "setting": "easy",
+          "sr_percent": 56.0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "policy": "pi0.5",
+          "method": "ahs_qha",
+          "setting": "hard",
+          "sr_percent": 33.0
+        },
+        {
+          "task": "handover_block",
+          "policy": "pi0",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 41.0
+        },
+        {
+          "task": "handover_block",
+          "policy": "pi0",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 10.0
+        },
+        {
+          "task": "handover_block",
+          "policy": "pi0",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 41.0
+        },
+        {
+          "task": "handover_block",
+          "policy": "pi0",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 5.0
+        },
+        {
+          "task": "handover_block",
+          "policy": "pi0",
+          "method": "ahs_qha",
+          "setting": "easy",
+          "sr_percent": 64.0
+        },
+        {
+          "task": "handover_block",
+          "policy": "pi0",
+          "method": "ahs_qha",
+          "setting": "hard",
+          "sr_percent": 9.0
+        },
+        {
+          "task": "handover_block",
+          "policy": "pi0.5",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 44.0
+        },
+        {
+          "task": "handover_block",
+          "policy": "pi0.5",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 14.0
+        },
+        {
+          "task": "handover_block",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 44.0
+        },
+        {
+          "task": "handover_block",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 14.0
+        },
+        {
+          "task": "handover_block",
+          "policy": "pi0.5",
+          "method": "ahs_qha",
+          "setting": "easy",
+          "sr_percent": 32.0
+        },
+        {
+          "task": "handover_block",
+          "policy": "pi0.5",
+          "method": "ahs_qha",
+          "setting": "hard",
+          "sr_percent": 10.0
+        },
+        {
+          "task": "handover_mic",
+          "policy": "pi0",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "handover_mic",
+          "policy": "pi0",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 2.0
+        },
+        {
+          "task": "handover_mic",
+          "policy": "pi0",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "handover_mic",
+          "policy": "pi0",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 24.0
+        },
+        {
+          "task": "handover_mic",
+          "policy": "pi0",
+          "method": "ahs_qha",
+          "setting": "easy",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "handover_mic",
+          "policy": "pi0",
+          "method": "ahs_qha",
+          "setting": "hard",
+          "sr_percent": 30.0
+        },
+        {
+          "task": "handover_mic",
+          "policy": "pi0.5",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 98.0
+        },
+        {
+          "task": "handover_mic",
+          "policy": "pi0.5",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 64.0
+        },
+        {
+          "task": "handover_mic",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "handover_mic",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 56.0
+        },
+        {
+          "task": "handover_mic",
+          "policy": "pi0.5",
+          "method": "ahs_qha",
+          "setting": "easy",
+          "sr_percent": 98.0
+        },
+        {
+          "task": "handover_mic",
+          "policy": "pi0.5",
+          "method": "ahs_qha",
+          "setting": "hard",
+          "sr_percent": 59.0
+        },
+        {
+          "task": "hanging_mug",
+          "policy": "pi0",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 17.0
+        },
+        {
+          "task": "hanging_mug",
+          "policy": "pi0",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 3.0
+        },
+        {
+          "task": "hanging_mug",
+          "policy": "pi0",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 14.0
+        },
+        {
+          "task": "hanging_mug",
+          "policy": "pi0",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 9.0
+        },
+        {
+          "task": "hanging_mug",
+          "policy": "pi0",
+          "method": "ahs_qha",
+          "setting": "easy",
+          "sr_percent": 23.0
+        },
+        {
+          "task": "hanging_mug",
+          "policy": "pi0",
+          "method": "ahs_qha",
+          "setting": "hard",
+          "sr_percent": 10.0
+        },
+        {
+          "task": "hanging_mug",
+          "policy": "pi0.5",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 14.0
+        },
+        {
+          "task": "hanging_mug",
+          "policy": "pi0.5",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 8.0
+        },
+        {
+          "task": "hanging_mug",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 13.0
+        },
+        {
+          "task": "hanging_mug",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 12.0
+        },
+        {
+          "task": "hanging_mug",
+          "policy": "pi0.5",
+          "method": "ahs_qha",
+          "setting": "easy",
+          "sr_percent": 13.0
+        },
+        {
+          "task": "hanging_mug",
+          "policy": "pi0.5",
+          "method": "ahs_qha",
+          "setting": "hard",
+          "sr_percent": 14.0
+        },
+        {
+          "task": "place_a2b_left",
+          "policy": "pi0",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 24.0
+        },
+        {
+          "task": "place_a2b_left",
+          "policy": "pi0",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 1.0
+        },
+        {
+          "task": "place_a2b_left",
+          "policy": "pi0",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 34.0
+        },
+        {
+          "task": "place_a2b_left",
+          "policy": "pi0",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 0.0
+        },
+        {
+          "task": "place_a2b_left",
+          "policy": "pi0",
+          "method": "ahs_qha",
+          "setting": "easy",
+          "sr_percent": 39.0
+        },
+        {
+          "task": "place_a2b_left",
+          "policy": "pi0",
+          "method": "ahs_qha",
+          "setting": "hard",
+          "sr_percent": 1.0
+        },
+        {
+          "task": "place_a2b_left",
+          "policy": "pi0.5",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 41.0
+        },
+        {
+          "task": "place_a2b_left",
+          "policy": "pi0.5",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 4.0
+        },
+        {
+          "task": "place_a2b_left",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 47.0
+        },
+        {
+          "task": "place_a2b_left",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 4.0
+        },
+        {
+          "task": "place_a2b_left",
+          "policy": "pi0.5",
+          "method": "ahs_qha",
+          "setting": "easy",
+          "sr_percent": 47.0
+        },
+        {
+          "task": "place_a2b_left",
+          "policy": "pi0.5",
+          "method": "ahs_qha",
+          "setting": "hard",
+          "sr_percent": 15.0
+        },
+        {
+          "task": "place_bread_basket",
+          "policy": "pi0",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 11.0
+        },
+        {
+          "task": "place_bread_basket",
+          "policy": "pi0",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 8.0
+        },
+        {
+          "task": "place_bread_basket",
+          "policy": "pi0",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 18.0
+        },
+        {
+          "task": "place_bread_basket",
+          "policy": "pi0",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 16.0
+        },
+        {
+          "task": "place_bread_basket",
+          "policy": "pi0",
+          "method": "ahs_qha",
+          "setting": "easy",
+          "sr_percent": 15.0
+        },
+        {
+          "task": "place_bread_basket",
+          "policy": "pi0",
+          "method": "ahs_qha",
+          "setting": "hard",
+          "sr_percent": 10.0
+        },
+        {
+          "task": "place_bread_basket",
+          "policy": "pi0.5",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 30.0
+        },
+        {
+          "task": "place_bread_basket",
+          "policy": "pi0.5",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 17.0
+        },
+        {
+          "task": "place_bread_basket",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 50.0
+        },
+        {
+          "task": "place_bread_basket",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 29.0
+        },
+        {
+          "task": "place_bread_basket",
+          "policy": "pi0.5",
+          "method": "ahs_qha",
+          "setting": "easy",
+          "sr_percent": 55.0
+        },
+        {
+          "task": "place_bread_basket",
+          "policy": "pi0.5",
+          "method": "ahs_qha",
+          "setting": "hard",
+          "sr_percent": 41.0
+        },
+        {
+          "task": "place_bread_skillet",
+          "policy": "pi0",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 15.0
+        },
+        {
+          "task": "place_bread_skillet",
+          "policy": "pi0",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 2.0
+        },
+        {
+          "task": "place_bread_skillet",
+          "policy": "pi0",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 23.0
+        },
+        {
+          "task": "place_bread_skillet",
+          "policy": "pi0",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 5.0
+        },
+        {
+          "task": "place_bread_skillet",
+          "policy": "pi0",
+          "method": "ahs_qha",
+          "setting": "easy",
+          "sr_percent": 23.0
+        },
+        {
+          "task": "place_bread_skillet",
+          "policy": "pi0",
+          "method": "ahs_qha",
+          "setting": "hard",
+          "sr_percent": 2.0
+        },
+        {
+          "task": "place_bread_skillet",
+          "policy": "pi0.5",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 24.0
+        },
+        {
+          "task": "place_bread_skillet",
+          "policy": "pi0.5",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 10.0
+        },
+        {
+          "task": "place_bread_skillet",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 36.0
+        },
+        {
+          "task": "place_bread_skillet",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 19.0
+        },
+        {
+          "task": "place_bread_skillet",
+          "policy": "pi0.5",
+          "method": "ahs_qha",
+          "setting": "easy",
+          "sr_percent": 44.0
+        },
+        {
+          "task": "place_bread_skillet",
+          "policy": "pi0.5",
+          "method": "ahs_qha",
+          "setting": "hard",
+          "sr_percent": 19.0
+        },
+        {
+          "task": "place_can_basket",
+          "policy": "pi0",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 33.0
+        },
+        {
+          "task": "place_can_basket",
+          "policy": "pi0",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 5.0
+        },
+        {
+          "task": "place_can_basket",
+          "policy": "pi0",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 22.0
+        },
+        {
+          "task": "place_can_basket",
+          "policy": "pi0",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 2.0
+        },
+        {
+          "task": "place_can_basket",
+          "policy": "pi0",
+          "method": "ahs_qha",
+          "setting": "easy",
+          "sr_percent": 33.0
+        },
+        {
+          "task": "place_can_basket",
+          "policy": "pi0",
+          "method": "ahs_qha",
+          "setting": "hard",
+          "sr_percent": 3.0
+        },
+        {
+          "task": "place_can_basket",
+          "policy": "pi0.5",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 35.0
+        },
+        {
+          "task": "place_can_basket",
+          "policy": "pi0.5",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 15.0
+        },
+        {
+          "task": "place_can_basket",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 50.0
+        },
+        {
+          "task": "place_can_basket",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 29.0
+        },
+        {
+          "task": "place_can_basket",
+          "policy": "pi0.5",
+          "method": "ahs_qha",
+          "setting": "easy",
+          "sr_percent": 55.0
+        },
+        {
+          "task": "place_can_basket",
+          "policy": "pi0.5",
+          "method": "ahs_qha",
+          "setting": "hard",
+          "sr_percent": 34.0
+        }
+      ],
+      "overall": [
+        {
+          "policy": "pi0",
+          "base": 18.19,
+          "ahs": 21.38,
+          "ahs_qha": 24.88
+        },
+        {
+          "policy": "pi0.5",
+          "base": 29.63,
+          "ahs": 36.25,
+          "ahs_qha": 39.06
+        }
+      ]
+    },
+    "table2b": {
+      "page": 7,
+      "rows": [
+        {
+          "task": "blocks_ranking_rgb",
+          "base_sr_percent": 28,
+          "ahs_sr_percent": 38.5,
+          "ahs_qha_sr_percent": 43.5,
+          "delta_pp": 5
+        },
+        {
+          "task": "place_bread_basket",
+          "base_sr_percent": 23.5,
+          "ahs_sr_percent": 41.5,
+          "ahs_qha_sr_percent": 42,
+          "delta_pp": 0.5
+        },
+        {
+          "task": "overall",
+          "base_sr_percent": 25.75,
+          "ahs_sr_percent": 40,
+          "ahs_qha_sr_percent": 42.75,
+          "delta_pp": 2.75
+        }
+      ]
+    },
+    "table3": {
+      "page": 8,
+      "rows": [
+        {
+          "candidate_set": "fixed",
+          "candidate_count": null,
+          "sr_percent": 22,
+          "delta_pp": null,
+          "replan_ms": 95.83,
+          "overhead_percent": null,
+          "replan_count": 4.22,
+          "episode_wall_s": 22.43
+        },
+        {
+          "candidate_set": "K5",
+          "candidate_count": 5,
+          "sr_percent": 33,
+          "delta_pp": 11,
+          "replan_ms": 96.5,
+          "overhead_percent": 0.7,
+          "replan_count": 8.36,
+          "episode_wall_s": 23.17
+        },
+        {
+          "candidate_set": "K10",
+          "candidate_count": 10,
+          "sr_percent": 32.5,
+          "delta_pp": 10.5,
+          "replan_ms": 96.84,
+          "overhead_percent": 1.05,
+          "replan_count": 9.34,
+          "episode_wall_s": 23.08
+        },
+        {
+          "candidate_set": "K50",
+          "candidate_count": 50,
+          "sr_percent": 34.88,
+          "delta_pp": 12.88,
+          "replan_ms": 99.28,
+          "overhead_percent": 3.6,
+          "replan_count": 10.57,
+          "episode_wall_s": 21.39
+        }
+      ],
+      "episode_wall_scope": "successful episodes only, as stated in section 5.4"
+    },
+    "table4": {
+      "page": 9,
+      "rows": [
+        {
+          "method": "base",
+          "easy_sr_percent": 20.75,
+          "hard_sr_percent": 4,
+          "overall_sr_percent": 12.38
+        },
+        {
+          "method": "inter_only",
+          "easy_sr_percent": 23.5,
+          "hard_sr_percent": 4,
+          "overall_sr_percent": 13.75
+        },
+        {
+          "method": "intra_only",
+          "easy_sr_percent": 23.75,
+          "hard_sr_percent": 5.25,
+          "overall_sr_percent": 14.5
+        },
+        {
+          "method": "both_no_posterior",
+          "easy_sr_percent": 25.5,
+          "hard_sr_percent": 3.75,
+          "overall_sr_percent": 14.63
+        },
+        {
+          "method": "ahs",
+          "easy_sr_percent": 24.25,
+          "hard_sr_percent": 5.75,
+          "overall_sr_percent": 15
+        },
+        {
+          "method": "ahs_qha",
+          "easy_sr_percent": 27.5,
+          "hard_sr_percent": 4,
+          "overall_sr_percent": 15.75
+        }
+      ]
+    },
+    "figure4": {
+      "page": 8,
+      "rows": [
+        {
+          "task": "fold_towel",
+          "base_score_percent": 35,
+          "ahs_score_percent": 36.7
+        },
+        {
+          "task": "move_bread_to_plate",
+          "base_score_percent": 57.8,
+          "ahs_score_percent": 65.6
+        },
+        {
+          "task": "move_drink_to_basket",
+          "base_score_percent": 58.9,
+          "ahs_score_percent": 64.4
+        },
+        {
+          "task": "duck_toy_to_drawer",
+          "base_score_percent": 50,
+          "ahs_score_percent": 63.3
+        }
+      ],
+      "metric": "normalized process score",
+      "overall": {
+        "base": 50.4,
+        "ahs": 57.5
+      },
+      "overall_source": "section 5.3; do not reconstruct rounded overall from rounded figure bars"
+    },
+    "table7": {
+      "page": 20,
+      "rows": [
+        {
+          "task": "blocks_ranking_rgb",
+          "setting": "easy",
+          "method": "ahs_only",
+          "sr_percent": 44.0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "setting": "easy",
+          "method": "qha_only",
+          "sr_percent": 48.0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "setting": "easy",
+          "method": "ahs_qha",
+          "sr_percent": 57.0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "setting": "hard",
+          "method": "ahs_only",
+          "sr_percent": 33.0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "setting": "hard",
+          "method": "qha_only",
+          "sr_percent": 29.0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "setting": "hard",
+          "method": "ahs_qha",
+          "sr_percent": 30.0
+        },
+        {
+          "task": "place_bread_basket",
+          "setting": "easy",
+          "method": "ahs_only",
+          "sr_percent": 52.0
+        },
+        {
+          "task": "place_bread_basket",
+          "setting": "easy",
+          "method": "qha_only",
+          "sr_percent": 50.0
+        },
+        {
+          "task": "place_bread_basket",
+          "setting": "easy",
+          "method": "ahs_qha",
+          "sr_percent": 49.0
+        },
+        {
+          "task": "place_bread_basket",
+          "setting": "hard",
+          "method": "ahs_only",
+          "sr_percent": 31.0
+        },
+        {
+          "task": "place_bread_basket",
+          "setting": "hard",
+          "method": "qha_only",
+          "sr_percent": 31.0
+        },
+        {
+          "task": "place_bread_basket",
+          "setting": "hard",
+          "method": "ahs_qha",
+          "sr_percent": 35.0
+        }
+      ],
+      "overall": {
+        "ahs_only": 40,
+        "qha_only": 39.5,
+        "ahs_qha": 42.75
+      }
+    },
+    "table8": {
+      "page": [
+        20,
+        21
+      ],
+      "rows": [
+        {
+          "task": "adjust_bottle",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "adjust_bottle",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "adjust_bottle",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 90.0
+        },
+        {
+          "task": "adjust_bottle",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 95.0
+        },
+        {
+          "task": "beat_block_hammer",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 70.0
+        },
+        {
+          "task": "beat_block_hammer",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 80.0
+        },
+        {
+          "task": "beat_block_hammer",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 15.0
+        },
+        {
+          "task": "beat_block_hammer",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 50.0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 80.0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 95.0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 40.0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 70.0
+        },
+        {
+          "task": "blocks_ranking_size",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 25.0
+        },
+        {
+          "task": "blocks_ranking_size",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 45.0
+        },
+        {
+          "task": "blocks_ranking_size",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 25.0
+        },
+        {
+          "task": "blocks_ranking_size",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 35.0
+        },
+        {
+          "task": "click_alarmclock",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 60.0
+        },
+        {
+          "task": "click_alarmclock",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 65.0
+        },
+        {
+          "task": "click_alarmclock",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 45.0
+        },
+        {
+          "task": "click_alarmclock",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 45.0
+        },
+        {
+          "task": "click_bell",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 35.0
+        },
+        {
+          "task": "click_bell",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 70.0
+        },
+        {
+          "task": "click_bell",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 55.0
+        },
+        {
+          "task": "click_bell",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 55.0
+        },
+        {
+          "task": "dump_bin_bigbin",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 95.0
+        },
+        {
+          "task": "dump_bin_bigbin",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 95.0
+        },
+        {
+          "task": "dump_bin_bigbin",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 80.0
+        },
+        {
+          "task": "dump_bin_bigbin",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 75.0
+        },
+        {
+          "task": "grab_roller",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "grab_roller",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "grab_roller",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 90.0
+        },
+        {
+          "task": "grab_roller",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 90.0
+        },
+        {
+          "task": "handover_block",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 65.0
+        },
+        {
+          "task": "handover_block",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 65.0
+        },
+        {
+          "task": "handover_block",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 10.0
+        },
+        {
+          "task": "handover_block",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 35.0
+        },
+        {
+          "task": "handover_mic",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "handover_mic",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "handover_mic",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 15.0
+        },
+        {
+          "task": "handover_mic",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 15.0
+        },
+        {
+          "task": "hanging_mug",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 20.0
+        },
+        {
+          "task": "hanging_mug",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 30.0
+        },
+        {
+          "task": "hanging_mug",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 5.0
+        },
+        {
+          "task": "hanging_mug",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 10.0
+        },
+        {
+          "task": "lift_pot",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 65.0
+        },
+        {
+          "task": "lift_pot",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 70.0
+        },
+        {
+          "task": "lift_pot",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 30.0
+        },
+        {
+          "task": "lift_pot",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 35.0
+        },
+        {
+          "task": "move_can_pot",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 50.0
+        },
+        {
+          "task": "move_can_pot",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 75.0
+        },
+        {
+          "task": "move_can_pot",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 10.0
+        },
+        {
+          "task": "move_can_pot",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 25.0
+        },
+        {
+          "task": "move_pillbottle_pad",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 55.0
+        },
+        {
+          "task": "move_pillbottle_pad",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 80.0
+        },
+        {
+          "task": "move_pillbottle_pad",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 30.0
+        },
+        {
+          "task": "move_pillbottle_pad",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 30.0
+        },
+        {
+          "task": "move_playingcard_away",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 90.0
+        },
+        {
+          "task": "move_playingcard_away",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 80.0
+        },
+        {
+          "task": "move_playingcard_away",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 75.0
+        },
+        {
+          "task": "move_playingcard_away",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 75.0
+        },
+        {
+          "task": "move_stapler_pad",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 20.0
+        },
+        {
+          "task": "move_stapler_pad",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 35.0
+        },
+        {
+          "task": "move_stapler_pad",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 20.0
+        },
+        {
+          "task": "move_stapler_pad",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 5.0
+        },
+        {
+          "task": "open_laptop",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 95.0
+        },
+        {
+          "task": "open_laptop",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 90.0
+        },
+        {
+          "task": "open_laptop",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 85.0
+        },
+        {
+          "task": "open_laptop",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 70.0
+        },
+        {
+          "task": "open_microwave",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 85.0
+        },
+        {
+          "task": "open_microwave",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 50.0
+        },
+        {
+          "task": "open_microwave",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 35.0
+        },
+        {
+          "task": "open_microwave",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 25.0
+        },
+        {
+          "task": "pick_diverse_bottles",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 45.0
+        },
+        {
+          "task": "pick_diverse_bottles",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 55.0
+        },
+        {
+          "task": "pick_diverse_bottles",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 35.0
+        },
+        {
+          "task": "pick_diverse_bottles",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 70.0
+        },
+        {
+          "task": "pick_dual_bottles",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 55.0
+        },
+        {
+          "task": "pick_dual_bottles",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 70.0
+        },
+        {
+          "task": "pick_dual_bottles",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 75.0
+        },
+        {
+          "task": "pick_dual_bottles",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 75.0
+        },
+        {
+          "task": "place_a2b_left",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 75.0
+        },
+        {
+          "task": "place_a2b_left",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 70.0
+        },
+        {
+          "task": "place_a2b_left",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 55.0
+        },
+        {
+          "task": "place_a2b_left",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 65.0
+        },
+        {
+          "task": "place_a2b_right",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 70.0
+        },
+        {
+          "task": "place_a2b_right",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 75.0
+        },
+        {
+          "task": "place_a2b_right",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 50.0
+        },
+        {
+          "task": "place_a2b_right",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 50.0
+        },
+        {
+          "task": "place_bread_basket",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 55.0
+        },
+        {
+          "task": "place_bread_basket",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 75.0
+        },
+        {
+          "task": "place_bread_basket",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 55.0
+        },
+        {
+          "task": "place_bread_basket",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 55.0
+        },
+        {
+          "task": "place_bread_skillet",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 35.0
+        },
+        {
+          "task": "place_bread_skillet",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 55.0
+        },
+        {
+          "task": "place_bread_skillet",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 60.0
+        },
+        {
+          "task": "place_bread_skillet",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 55.0
+        },
+        {
+          "task": "place_burger_fries",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 95.0
+        },
+        {
+          "task": "place_burger_fries",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 95.0
+        },
+        {
+          "task": "place_burger_fries",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 90.0
+        },
+        {
+          "task": "place_burger_fries",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "place_can_basket",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 40.0
+        },
+        {
+          "task": "place_can_basket",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 85.0
+        },
+        {
+          "task": "place_can_basket",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 0.0
+        },
+        {
+          "task": "place_can_basket",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 35.0
+        },
+        {
+          "task": "place_cans_plasticbox",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 40.0
+        },
+        {
+          "task": "place_cans_plasticbox",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 85.0
+        },
+        {
+          "task": "place_cans_plasticbox",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 55.0
+        },
+        {
+          "task": "place_cans_plasticbox",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 80.0
+        },
+        {
+          "task": "place_container_plate",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 75.0
+        },
+        {
+          "task": "place_container_plate",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 90.0
+        },
+        {
+          "task": "place_container_plate",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 80.0
+        },
+        {
+          "task": "place_container_plate",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 80.0
+        },
+        {
+          "task": "place_dual_shoes",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 75.0
+        },
+        {
+          "task": "place_dual_shoes",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 85.0
+        },
+        {
+          "task": "place_dual_shoes",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 50.0
+        },
+        {
+          "task": "place_dual_shoes",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 60.0
+        },
+        {
+          "task": "place_empty_cup",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "place_empty_cup",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "place_empty_cup",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 65.0
+        },
+        {
+          "task": "place_empty_cup",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 70.0
+        },
+        {
+          "task": "place_fan",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 75.0
+        },
+        {
+          "task": "place_fan",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 75.0
+        },
+        {
+          "task": "place_fan",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 45.0
+        },
+        {
+          "task": "place_fan",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 40.0
+        },
+        {
+          "task": "place_mouse_pad",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 15.0
+        },
+        {
+          "task": "place_mouse_pad",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 45.0
+        },
+        {
+          "task": "place_mouse_pad",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 25.0
+        },
+        {
+          "task": "place_mouse_pad",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 25.0
+        },
+        {
+          "task": "place_object_basket",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 50.0
+        },
+        {
+          "task": "place_object_basket",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 60.0
+        },
+        {
+          "task": "place_object_basket",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 20.0
+        },
+        {
+          "task": "place_object_basket",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 35.0
+        },
+        {
+          "task": "place_object_scale",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 60.0
+        },
+        {
+          "task": "place_object_scale",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 85.0
+        },
+        {
+          "task": "place_object_scale",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 45.0
+        },
+        {
+          "task": "place_object_scale",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 50.0
+        },
+        {
+          "task": "place_object_stand",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 85.0
+        },
+        {
+          "task": "place_object_stand",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 80.0
+        },
+        {
+          "task": "place_object_stand",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 55.0
+        },
+        {
+          "task": "place_object_stand",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 90.0
+        },
+        {
+          "task": "place_phone_stand",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 65.0
+        },
+        {
+          "task": "place_phone_stand",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 65.0
+        },
+        {
+          "task": "place_phone_stand",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 45.0
+        },
+        {
+          "task": "place_phone_stand",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 35.0
+        },
+        {
+          "task": "place_shoe",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 85.0
+        },
+        {
+          "task": "place_shoe",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 90.0
+        },
+        {
+          "task": "place_shoe",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 75.0
+        },
+        {
+          "task": "place_shoe",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 55.0
+        },
+        {
+          "task": "press_stapler",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "press_stapler",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 90.0
+        },
+        {
+          "task": "press_stapler",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 60.0
+        },
+        {
+          "task": "press_stapler",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 70.0
+        },
+        {
+          "task": "put_bottles_dustbin",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 45.0
+        },
+        {
+          "task": "put_bottles_dustbin",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 65.0
+        },
+        {
+          "task": "put_bottles_dustbin",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 50.0
+        },
+        {
+          "task": "put_bottles_dustbin",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 55.0
+        },
+        {
+          "task": "put_object_cabinet",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 25.0
+        },
+        {
+          "task": "put_object_cabinet",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 35.0
+        },
+        {
+          "task": "put_object_cabinet",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 20.0
+        },
+        {
+          "task": "put_object_cabinet",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 15.0
+        },
+        {
+          "task": "rotate_qrcode",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 80.0
+        },
+        {
+          "task": "rotate_qrcode",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 85.0
+        },
+        {
+          "task": "rotate_qrcode",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 30.0
+        },
+        {
+          "task": "rotate_qrcode",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 30.0
+        },
+        {
+          "task": "scan_object",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 20.0
+        },
+        {
+          "task": "scan_object",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 40.0
+        },
+        {
+          "task": "scan_object",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 20.0
+        },
+        {
+          "task": "scan_object",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 50.0
+        },
+        {
+          "task": "shake_bottle",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "shake_bottle",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "shake_bottle",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "shake_bottle",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "shake_bottle_horizontally",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "shake_bottle_horizontally",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "shake_bottle_horizontally",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "shake_bottle_horizontally",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "stack_blocks_three",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 75.0
+        },
+        {
+          "task": "stack_blocks_three",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 55.0
+        },
+        {
+          "task": "stack_blocks_three",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 35.0
+        },
+        {
+          "task": "stack_blocks_three",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 45.0
+        },
+        {
+          "task": "stack_blocks_two",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 85.0
+        },
+        {
+          "task": "stack_blocks_two",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "stack_blocks_two",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 80.0
+        },
+        {
+          "task": "stack_blocks_two",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 90.0
+        },
+        {
+          "task": "stack_bowls_three",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 60.0
+        },
+        {
+          "task": "stack_bowls_three",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 65.0
+        },
+        {
+          "task": "stack_bowls_three",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 35.0
+        },
+        {
+          "task": "stack_bowls_three",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 30.0
+        },
+        {
+          "task": "stack_bowls_two",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "stack_bowls_two",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 85.0
+        },
+        {
+          "task": "stack_bowls_two",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 85.0
+        },
+        {
+          "task": "stack_bowls_two",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 90.0
+        },
+        {
+          "task": "stamp_seal",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 35.0
+        },
+        {
+          "task": "stamp_seal",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 30.0
+        },
+        {
+          "task": "stamp_seal",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 25.0
+        },
+        {
+          "task": "stamp_seal",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 30.0
+        },
+        {
+          "task": "turn_switch",
+          "setting": "easy",
+          "method": "base",
+          "sr_percent": 40.0
+        },
+        {
+          "task": "turn_switch",
+          "setting": "easy",
+          "method": "ahs",
+          "sr_percent": 40.0
+        },
+        {
+          "task": "turn_switch",
+          "setting": "hard",
+          "method": "base",
+          "sr_percent": 25.0
+        },
+        {
+          "task": "turn_switch",
+          "setting": "hard",
+          "method": "ahs",
+          "sr_percent": 25.0
+        }
+      ],
+      "overall": {
+        "base": 56.7,
+        "ahs": 63.5
+      },
+      "mean_by_setting": {
+        "easy_base": 65.4,
+        "easy_ahs": 73.1,
+        "hard_base": 48,
+        "hard_ahs": 53.9
+      }
+    },
+    "table9": {
+      "page": 22,
+      "rows": [
+        {
+          "task": "blocks_ranking_rgb",
+          "policy": "Fast-WAM",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 99.0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "policy": "Fast-WAM",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 98.0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "policy": "Fast-WAM",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "policy": "Fast-WAM",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "policy": "X-VLA",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 87.0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "policy": "X-VLA",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 34.0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "policy": "X-VLA",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 95.0
+        },
+        {
+          "task": "blocks_ranking_rgb",
+          "policy": "X-VLA",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 38.0
+        },
+        {
+          "task": "handover_block",
+          "policy": "Fast-WAM",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 94.0
+        },
+        {
+          "task": "handover_block",
+          "policy": "Fast-WAM",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 81.0
+        },
+        {
+          "task": "handover_block",
+          "policy": "Fast-WAM",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 91.0
+        },
+        {
+          "task": "handover_block",
+          "policy": "Fast-WAM",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 82.0
+        },
+        {
+          "task": "handover_block",
+          "policy": "X-VLA",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 89.0
+        },
+        {
+          "task": "handover_block",
+          "policy": "X-VLA",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 2.0
+        },
+        {
+          "task": "handover_block",
+          "policy": "X-VLA",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 88.0
+        },
+        {
+          "task": "handover_block",
+          "policy": "X-VLA",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 1.0
+        },
+        {
+          "task": "handover_mic",
+          "policy": "Fast-WAM",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "handover_mic",
+          "policy": "Fast-WAM",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 99.0
+        },
+        {
+          "task": "handover_mic",
+          "policy": "Fast-WAM",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "handover_mic",
+          "policy": "Fast-WAM",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "handover_mic",
+          "policy": "X-VLA",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 97.0
+        },
+        {
+          "task": "handover_mic",
+          "policy": "X-VLA",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 1.0
+        },
+        {
+          "task": "handover_mic",
+          "policy": "X-VLA",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 100.0
+        },
+        {
+          "task": "handover_mic",
+          "policy": "X-VLA",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 1.0
+        },
+        {
+          "task": "hanging_mug",
+          "policy": "Fast-WAM",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 66.0
+        },
+        {
+          "task": "hanging_mug",
+          "policy": "Fast-WAM",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 64.0
+        },
+        {
+          "task": "hanging_mug",
+          "policy": "Fast-WAM",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 71.0
+        },
+        {
+          "task": "hanging_mug",
+          "policy": "Fast-WAM",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 69.0
+        },
+        {
+          "task": "hanging_mug",
+          "policy": "X-VLA",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 32.0
+        },
+        {
+          "task": "hanging_mug",
+          "policy": "X-VLA",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 8.0
+        },
+        {
+          "task": "hanging_mug",
+          "policy": "X-VLA",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 35.0
+        },
+        {
+          "task": "hanging_mug",
+          "policy": "X-VLA",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 4.0
+        },
+        {
+          "task": "place_a2b_left",
+          "policy": "Fast-WAM",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 95.0
+        },
+        {
+          "task": "place_a2b_left",
+          "policy": "Fast-WAM",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 95.0
+        },
+        {
+          "task": "place_a2b_left",
+          "policy": "Fast-WAM",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 93.0
+        },
+        {
+          "task": "place_a2b_left",
+          "policy": "Fast-WAM",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 93.0
+        },
+        {
+          "task": "place_a2b_left",
+          "policy": "X-VLA",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 31.0
+        },
+        {
+          "task": "place_a2b_left",
+          "policy": "X-VLA",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 25.0
+        },
+        {
+          "task": "place_a2b_left",
+          "policy": "X-VLA",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 40.0
+        },
+        {
+          "task": "place_a2b_left",
+          "policy": "X-VLA",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 21.0
+        },
+        {
+          "task": "place_bread_basket",
+          "policy": "Fast-WAM",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 91.0
+        },
+        {
+          "task": "place_bread_basket",
+          "policy": "Fast-WAM",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 91.0
+        },
+        {
+          "task": "place_bread_basket",
+          "policy": "Fast-WAM",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 93.0
+        },
+        {
+          "task": "place_bread_basket",
+          "policy": "Fast-WAM",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 94.0
+        },
+        {
+          "task": "place_bread_basket",
+          "policy": "X-VLA",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 87.0
+        },
+        {
+          "task": "place_bread_basket",
+          "policy": "X-VLA",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 41.0
+        },
+        {
+          "task": "place_bread_basket",
+          "policy": "X-VLA",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 80.0
+        },
+        {
+          "task": "place_bread_basket",
+          "policy": "X-VLA",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 42.0
+        },
+        {
+          "task": "place_bread_skillet",
+          "policy": "Fast-WAM",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 91.0
+        },
+        {
+          "task": "place_bread_skillet",
+          "policy": "Fast-WAM",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 91.0
+        },
+        {
+          "task": "place_bread_skillet",
+          "policy": "Fast-WAM",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 94.0
+        },
+        {
+          "task": "place_bread_skillet",
+          "policy": "Fast-WAM",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 94.0
+        },
+        {
+          "task": "place_bread_skillet",
+          "policy": "X-VLA",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 86.0
+        },
+        {
+          "task": "place_bread_skillet",
+          "policy": "X-VLA",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 22.0
+        },
+        {
+          "task": "place_bread_skillet",
+          "policy": "X-VLA",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 88.0
+        },
+        {
+          "task": "place_bread_skillet",
+          "policy": "X-VLA",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 23.0
+        },
+        {
+          "task": "place_can_basket",
+          "policy": "Fast-WAM",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 71.0
+        },
+        {
+          "task": "place_can_basket",
+          "policy": "Fast-WAM",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 63.0
+        },
+        {
+          "task": "place_can_basket",
+          "policy": "Fast-WAM",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 69.0
+        },
+        {
+          "task": "place_can_basket",
+          "policy": "Fast-WAM",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 67.0
+        },
+        {
+          "task": "place_can_basket",
+          "policy": "X-VLA",
+          "method": "base",
+          "setting": "easy",
+          "sr_percent": 87.0
+        },
+        {
+          "task": "place_can_basket",
+          "policy": "X-VLA",
+          "method": "base",
+          "setting": "hard",
+          "sr_percent": 30.0
+        },
+        {
+          "task": "place_can_basket",
+          "policy": "X-VLA",
+          "method": "ahs",
+          "setting": "easy",
+          "sr_percent": 80.0
+        },
+        {
+          "task": "place_can_basket",
+          "policy": "X-VLA",
+          "method": "ahs",
+          "setting": "hard",
+          "sr_percent": 28.0
+        }
+      ]
+    },
+    "table10": {
+      "page": 22,
+      "rows": [
+        {
+          "task": "PnPBottleToCabinetClose",
+          "policy": "QwenFAST",
+          "method": "base",
+          "sr_percent": 38.0
+        },
+        {
+          "task": "PnPBottleToCabinetClose",
+          "policy": "QwenPI",
+          "method": "base",
+          "sr_percent": 26.0
+        },
+        {
+          "task": "PnPBottleToCabinetClose",
+          "policy": "GR00T N1.5",
+          "method": "base",
+          "sr_percent": 64.0
+        },
+        {
+          "task": "PnPBottleToCabinetClose",
+          "policy": "GR00T N1.5",
+          "method": "ahs",
+          "sr_percent": 68.0
+        },
+        {
+          "task": "PnPBottleToCabinetClose",
+          "policy": "GR00T N1.6",
+          "method": "base",
+          "sr_percent": 51.5
+        },
+        {
+          "task": "PnPBottleToCabinetClose",
+          "policy": "GR00T N1.6",
+          "method": "ahs",
+          "sr_percent": 54.0
+        },
+        {
+          "task": "PnPBottleToCabinetClose",
+          "policy": "Qwen3GR00T",
+          "method": "base",
+          "sr_percent": 46.0
+        },
+        {
+          "task": "PnPBottleToCabinetClose",
+          "policy": "Qwen3GR00T",
+          "method": "ahs",
+          "sr_percent": 64.0
+        },
+        {
+          "task": "PnPBottleToCabinetClose",
+          "policy": "pi0.5",
+          "method": "base",
+          "sr_percent": 64.0
+        },
+        {
+          "task": "PnPBottleToCabinetClose",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "sr_percent": 68.0
+        },
+        {
+          "task": "PnPCanToDrawerClose",
+          "policy": "QwenFAST",
+          "method": "base",
+          "sr_percent": 44.0
+        },
+        {
+          "task": "PnPCanToDrawerClose",
+          "policy": "QwenPI",
+          "method": "base",
+          "sr_percent": 62.0
+        },
+        {
+          "task": "PnPCanToDrawerClose",
+          "policy": "GR00T N1.5",
+          "method": "base",
+          "sr_percent": 18.0
+        },
+        {
+          "task": "PnPCanToDrawerClose",
+          "policy": "GR00T N1.5",
+          "method": "ahs",
+          "sr_percent": 12.0
+        },
+        {
+          "task": "PnPCanToDrawerClose",
+          "policy": "GR00T N1.6",
+          "method": "base",
+          "sr_percent": 13.0
+        },
+        {
+          "task": "PnPCanToDrawerClose",
+          "policy": "GR00T N1.6",
+          "method": "ahs",
+          "sr_percent": 12.0
+        },
+        {
+          "task": "PnPCanToDrawerClose",
+          "policy": "Qwen3GR00T",
+          "method": "base",
+          "sr_percent": 80.0
+        },
+        {
+          "task": "PnPCanToDrawerClose",
+          "policy": "Qwen3GR00T",
+          "method": "ahs",
+          "sr_percent": 80.0
+        },
+        {
+          "task": "PnPCanToDrawerClose",
+          "policy": "pi0.5",
+          "method": "base",
+          "sr_percent": 58.0
+        },
+        {
+          "task": "PnPCanToDrawerClose",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "sr_percent": 56.0
+        },
+        {
+          "task": "PnPCupToDrawerClose",
+          "policy": "QwenFAST",
+          "method": "base",
+          "sr_percent": 56.0
+        },
+        {
+          "task": "PnPCupToDrawerClose",
+          "policy": "QwenPI",
+          "method": "base",
+          "sr_percent": 42.0
+        },
+        {
+          "task": "PnPCupToDrawerClose",
+          "policy": "GR00T N1.5",
+          "method": "base",
+          "sr_percent": 12.0
+        },
+        {
+          "task": "PnPCupToDrawerClose",
+          "policy": "GR00T N1.5",
+          "method": "ahs",
+          "sr_percent": 4.0
+        },
+        {
+          "task": "PnPCupToDrawerClose",
+          "policy": "GR00T N1.6",
+          "method": "base",
+          "sr_percent": 8.5
+        },
+        {
+          "task": "PnPCupToDrawerClose",
+          "policy": "GR00T N1.6",
+          "method": "ahs",
+          "sr_percent": 14.0
+        },
+        {
+          "task": "PnPCupToDrawerClose",
+          "policy": "Qwen3GR00T",
+          "method": "base",
+          "sr_percent": 54.0
+        },
+        {
+          "task": "PnPCupToDrawerClose",
+          "policy": "Qwen3GR00T",
+          "method": "ahs",
+          "sr_percent": 52.0
+        },
+        {
+          "task": "PnPCupToDrawerClose",
+          "policy": "pi0.5",
+          "method": "base",
+          "sr_percent": 34.0
+        },
+        {
+          "task": "PnPCupToDrawerClose",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "sr_percent": 40.0
+        },
+        {
+          "task": "PnPMilkToMicrowaveClose",
+          "policy": "QwenFAST",
+          "method": "base",
+          "sr_percent": 44.0
+        },
+        {
+          "task": "PnPMilkToMicrowaveClose",
+          "policy": "QwenPI",
+          "method": "base",
+          "sr_percent": 50.0
+        },
+        {
+          "task": "PnPMilkToMicrowaveClose",
+          "policy": "GR00T N1.5",
+          "method": "base",
+          "sr_percent": 38.0
+        },
+        {
+          "task": "PnPMilkToMicrowaveClose",
+          "policy": "GR00T N1.5",
+          "method": "ahs",
+          "sr_percent": 34.0
+        },
+        {
+          "task": "PnPMilkToMicrowaveClose",
+          "policy": "GR00T N1.6",
+          "method": "base",
+          "sr_percent": 14.0
+        },
+        {
+          "task": "PnPMilkToMicrowaveClose",
+          "policy": "GR00T N1.6",
+          "method": "ahs",
+          "sr_percent": 20.0
+        },
+        {
+          "task": "PnPMilkToMicrowaveClose",
+          "policy": "Qwen3GR00T",
+          "method": "base",
+          "sr_percent": 48.0
+        },
+        {
+          "task": "PnPMilkToMicrowaveClose",
+          "policy": "Qwen3GR00T",
+          "method": "ahs",
+          "sr_percent": 42.0
+        },
+        {
+          "task": "PnPMilkToMicrowaveClose",
+          "policy": "pi0.5",
+          "method": "base",
+          "sr_percent": 40.0
+        },
+        {
+          "task": "PnPMilkToMicrowaveClose",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "sr_percent": 44.0
+        },
+        {
+          "task": "PnPPotatoToMicrowaveClose",
+          "policy": "QwenFAST",
+          "method": "base",
+          "sr_percent": 14.0
+        },
+        {
+          "task": "PnPPotatoToMicrowaveClose",
+          "policy": "QwenPI",
+          "method": "base",
+          "sr_percent": 42.0
+        },
+        {
+          "task": "PnPPotatoToMicrowaveClose",
+          "policy": "GR00T N1.5",
+          "method": "base",
+          "sr_percent": 54.0
+        },
+        {
+          "task": "PnPPotatoToMicrowaveClose",
+          "policy": "GR00T N1.5",
+          "method": "ahs",
+          "sr_percent": 36.0
+        },
+        {
+          "task": "PnPPotatoToMicrowaveClose",
+          "policy": "GR00T N1.6",
+          "method": "base",
+          "sr_percent": 41.5
+        },
+        {
+          "task": "PnPPotatoToMicrowaveClose",
+          "policy": "GR00T N1.6",
+          "method": "ahs",
+          "sr_percent": 50.0
+        },
+        {
+          "task": "PnPPotatoToMicrowaveClose",
+          "policy": "Qwen3GR00T",
+          "method": "base",
+          "sr_percent": 28.0
+        },
+        {
+          "task": "PnPPotatoToMicrowaveClose",
+          "policy": "Qwen3GR00T",
+          "method": "ahs",
+          "sr_percent": 28.0
+        },
+        {
+          "task": "PnPPotatoToMicrowaveClose",
+          "policy": "pi0.5",
+          "method": "base",
+          "sr_percent": 22.0
+        },
+        {
+          "task": "PnPPotatoToMicrowaveClose",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "sr_percent": 30.0
+        },
+        {
+          "task": "PnPWineToCabinetClose",
+          "policy": "QwenFAST",
+          "method": "base",
+          "sr_percent": 14.0
+        },
+        {
+          "task": "PnPWineToCabinetClose",
+          "policy": "QwenPI",
+          "method": "base",
+          "sr_percent": 32.0
+        },
+        {
+          "task": "PnPWineToCabinetClose",
+          "policy": "GR00T N1.5",
+          "method": "base",
+          "sr_percent": 16.0
+        },
+        {
+          "task": "PnPWineToCabinetClose",
+          "policy": "GR00T N1.5",
+          "method": "ahs",
+          "sr_percent": 20.0
+        },
+        {
+          "task": "PnPWineToCabinetClose",
+          "policy": "GR00T N1.6",
+          "method": "base",
+          "sr_percent": 16.5
+        },
+        {
+          "task": "PnPWineToCabinetClose",
+          "policy": "GR00T N1.6",
+          "method": "ahs",
+          "sr_percent": 24.0
+        },
+        {
+          "task": "PnPWineToCabinetClose",
+          "policy": "Qwen3GR00T",
+          "method": "base",
+          "sr_percent": 46.0
+        },
+        {
+          "task": "PnPWineToCabinetClose",
+          "policy": "Qwen3GR00T",
+          "method": "ahs",
+          "sr_percent": 52.0
+        },
+        {
+          "task": "PnPWineToCabinetClose",
+          "policy": "pi0.5",
+          "method": "base",
+          "sr_percent": 52.0
+        },
+        {
+          "task": "PnPWineToCabinetClose",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "sr_percent": 56.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToBasket",
+          "policy": "QwenFAST",
+          "method": "base",
+          "sr_percent": 54.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToBasket",
+          "policy": "QwenPI",
+          "method": "base",
+          "sr_percent": 40.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToBasket",
+          "policy": "GR00T N1.5",
+          "method": "base",
+          "sr_percent": 50.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToBasket",
+          "policy": "GR00T N1.5",
+          "method": "ahs",
+          "sr_percent": 52.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToBasket",
+          "policy": "GR00T N1.6",
+          "method": "base",
+          "sr_percent": 58.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToBasket",
+          "policy": "GR00T N1.6",
+          "method": "ahs",
+          "sr_percent": 54.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToBasket",
+          "policy": "Qwen3GR00T",
+          "method": "base",
+          "sr_percent": 48.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToBasket",
+          "policy": "Qwen3GR00T",
+          "method": "ahs",
+          "sr_percent": 70.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToBasket",
+          "policy": "pi0.5",
+          "method": "base",
+          "sr_percent": 34.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToBasket",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "sr_percent": 34.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToCardboardbox",
+          "policy": "QwenFAST",
+          "method": "base",
+          "sr_percent": 42.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToCardboardbox",
+          "policy": "QwenPI",
+          "method": "base",
+          "sr_percent": 46.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToCardboardbox",
+          "policy": "GR00T N1.5",
+          "method": "base",
+          "sr_percent": 36.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToCardboardbox",
+          "policy": "GR00T N1.5",
+          "method": "ahs",
+          "sr_percent": 34.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToCardboardbox",
+          "policy": "GR00T N1.6",
+          "method": "base",
+          "sr_percent": 46.5
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToCardboardbox",
+          "policy": "GR00T N1.6",
+          "method": "ahs",
+          "sr_percent": 46.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToCardboardbox",
+          "policy": "Qwen3GR00T",
+          "method": "base",
+          "sr_percent": 40.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToCardboardbox",
+          "policy": "Qwen3GR00T",
+          "method": "ahs",
+          "sr_percent": 54.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToCardboardbox",
+          "policy": "pi0.5",
+          "method": "base",
+          "sr_percent": 32.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToCardboardbox",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "sr_percent": 40.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToPan",
+          "policy": "QwenFAST",
+          "method": "base",
+          "sr_percent": 58.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToPan",
+          "policy": "QwenPI",
+          "method": "base",
+          "sr_percent": 60.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToPan",
+          "policy": "GR00T N1.5",
+          "method": "base",
+          "sr_percent": 68.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToPan",
+          "policy": "GR00T N1.5",
+          "method": "ahs",
+          "sr_percent": 64.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToPan",
+          "policy": "GR00T N1.6",
+          "method": "base",
+          "sr_percent": 68.5
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToPan",
+          "policy": "GR00T N1.6",
+          "method": "ahs",
+          "sr_percent": 80.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToPan",
+          "policy": "Qwen3GR00T",
+          "method": "base",
+          "sr_percent": 68.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToPan",
+          "policy": "Qwen3GR00T",
+          "method": "ahs",
+          "sr_percent": 80.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToPan",
+          "policy": "pi0.5",
+          "method": "base",
+          "sr_percent": 54.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToPan",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "sr_percent": 58.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToPot",
+          "policy": "QwenFAST",
+          "method": "base",
+          "sr_percent": 58.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToPot",
+          "policy": "QwenPI",
+          "method": "base",
+          "sr_percent": 40.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToPot",
+          "policy": "GR00T N1.5",
+          "method": "base",
+          "sr_percent": 34.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToPot",
+          "policy": "GR00T N1.5",
+          "method": "ahs",
+          "sr_percent": 56.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToPot",
+          "policy": "GR00T N1.6",
+          "method": "base",
+          "sr_percent": 65.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToPot",
+          "policy": "GR00T N1.6",
+          "method": "ahs",
+          "sr_percent": 64.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToPot",
+          "policy": "Qwen3GR00T",
+          "method": "base",
+          "sr_percent": 52.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToPot",
+          "policy": "Qwen3GR00T",
+          "method": "ahs",
+          "sr_percent": 76.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToPot",
+          "policy": "pi0.5",
+          "method": "base",
+          "sr_percent": 46.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToPot",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "sr_percent": 40.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToTieredbasket",
+          "policy": "QwenFAST",
+          "method": "base",
+          "sr_percent": 40.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToTieredbasket",
+          "policy": "QwenPI",
+          "method": "base",
+          "sr_percent": 44.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToTieredbasket",
+          "policy": "GR00T N1.5",
+          "method": "base",
+          "sr_percent": 46.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToTieredbasket",
+          "policy": "GR00T N1.5",
+          "method": "ahs",
+          "sr_percent": 32.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToTieredbasket",
+          "policy": "GR00T N1.6",
+          "method": "base",
+          "sr_percent": 46.5
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToTieredbasket",
+          "policy": "GR00T N1.6",
+          "method": "ahs",
+          "sr_percent": 54.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToTieredbasket",
+          "policy": "Qwen3GR00T",
+          "method": "base",
+          "sr_percent": 56.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToTieredbasket",
+          "policy": "Qwen3GR00T",
+          "method": "ahs",
+          "sr_percent": 44.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToTieredbasket",
+          "policy": "pi0.5",
+          "method": "base",
+          "sr_percent": 22.0
+        },
+        {
+          "task": "PnPNovelFromCuttingboardToTieredbasket",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "sr_percent": 28.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToBasket",
+          "policy": "QwenFAST",
+          "method": "base",
+          "sr_percent": 36.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToBasket",
+          "policy": "QwenPI",
+          "method": "base",
+          "sr_percent": 44.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToBasket",
+          "policy": "GR00T N1.5",
+          "method": "base",
+          "sr_percent": 50.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToBasket",
+          "policy": "GR00T N1.5",
+          "method": "ahs",
+          "sr_percent": 46.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToBasket",
+          "policy": "GR00T N1.6",
+          "method": "base",
+          "sr_percent": 58.5
+        },
+        {
+          "task": "PnPNovelFromPlacematToBasket",
+          "policy": "GR00T N1.6",
+          "method": "ahs",
+          "sr_percent": 48.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToBasket",
+          "policy": "Qwen3GR00T",
+          "method": "base",
+          "sr_percent": 42.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToBasket",
+          "policy": "Qwen3GR00T",
+          "method": "ahs",
+          "sr_percent": 54.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToBasket",
+          "policy": "pi0.5",
+          "method": "base",
+          "sr_percent": 42.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToBasket",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "sr_percent": 46.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToBowl",
+          "policy": "QwenFAST",
+          "method": "base",
+          "sr_percent": 38.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToBowl",
+          "policy": "QwenPI",
+          "method": "base",
+          "sr_percent": 52.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToBowl",
+          "policy": "GR00T N1.5",
+          "method": "base",
+          "sr_percent": 50.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToBowl",
+          "policy": "GR00T N1.5",
+          "method": "ahs",
+          "sr_percent": 62.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToBowl",
+          "policy": "GR00T N1.6",
+          "method": "base",
+          "sr_percent": 57.5
+        },
+        {
+          "task": "PnPNovelFromPlacematToBowl",
+          "policy": "GR00T N1.6",
+          "method": "ahs",
+          "sr_percent": 60.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToBowl",
+          "policy": "Qwen3GR00T",
+          "method": "base",
+          "sr_percent": 44.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToBowl",
+          "policy": "Qwen3GR00T",
+          "method": "ahs",
+          "sr_percent": 66.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToBowl",
+          "policy": "pi0.5",
+          "method": "base",
+          "sr_percent": 34.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToBowl",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "sr_percent": 32.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToPlate",
+          "policy": "QwenFAST",
+          "method": "base",
+          "sr_percent": 42.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToPlate",
+          "policy": "QwenPI",
+          "method": "base",
+          "sr_percent": 50.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToPlate",
+          "policy": "GR00T N1.5",
+          "method": "base",
+          "sr_percent": 62.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToPlate",
+          "policy": "GR00T N1.5",
+          "method": "ahs",
+          "sr_percent": 66.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToPlate",
+          "policy": "GR00T N1.6",
+          "method": "base",
+          "sr_percent": 63.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToPlate",
+          "policy": "GR00T N1.6",
+          "method": "ahs",
+          "sr_percent": 82.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToPlate",
+          "policy": "Qwen3GR00T",
+          "method": "base",
+          "sr_percent": 48.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToPlate",
+          "policy": "Qwen3GR00T",
+          "method": "ahs",
+          "sr_percent": 72.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToPlate",
+          "policy": "pi0.5",
+          "method": "base",
+          "sr_percent": 46.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToPlate",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "sr_percent": 48.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToTieredshelf",
+          "policy": "QwenFAST",
+          "method": "base",
+          "sr_percent": 18.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToTieredshelf",
+          "policy": "QwenPI",
+          "method": "base",
+          "sr_percent": 28.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToTieredshelf",
+          "policy": "GR00T N1.5",
+          "method": "base",
+          "sr_percent": 14.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToTieredshelf",
+          "policy": "GR00T N1.5",
+          "method": "ahs",
+          "sr_percent": 26.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToTieredshelf",
+          "policy": "GR00T N1.6",
+          "method": "base",
+          "sr_percent": 28.5
+        },
+        {
+          "task": "PnPNovelFromPlacematToTieredshelf",
+          "policy": "GR00T N1.6",
+          "method": "ahs",
+          "sr_percent": 36.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToTieredshelf",
+          "policy": "Qwen3GR00T",
+          "method": "base",
+          "sr_percent": 18.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToTieredshelf",
+          "policy": "Qwen3GR00T",
+          "method": "ahs",
+          "sr_percent": 20.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToTieredshelf",
+          "policy": "pi0.5",
+          "method": "base",
+          "sr_percent": 28.0
+        },
+        {
+          "task": "PnPNovelFromPlacematToTieredshelf",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "sr_percent": 28.0
+        },
+        {
+          "task": "PnPNovelFromPlateToBowl",
+          "policy": "QwenFAST",
+          "method": "base",
+          "sr_percent": 52.0
+        },
+        {
+          "task": "PnPNovelFromPlateToBowl",
+          "policy": "QwenPI",
+          "method": "base",
+          "sr_percent": 52.0
+        },
+        {
+          "task": "PnPNovelFromPlateToBowl",
+          "policy": "GR00T N1.5",
+          "method": "base",
+          "sr_percent": 58.0
+        },
+        {
+          "task": "PnPNovelFromPlateToBowl",
+          "policy": "GR00T N1.5",
+          "method": "ahs",
+          "sr_percent": 58.0
+        },
+        {
+          "task": "PnPNovelFromPlateToBowl",
+          "policy": "GR00T N1.6",
+          "method": "base",
+          "sr_percent": 57.0
+        },
+        {
+          "task": "PnPNovelFromPlateToBowl",
+          "policy": "GR00T N1.6",
+          "method": "ahs",
+          "sr_percent": 58.0
+        },
+        {
+          "task": "PnPNovelFromPlateToBowl",
+          "policy": "Qwen3GR00T",
+          "method": "base",
+          "sr_percent": 60.0
+        },
+        {
+          "task": "PnPNovelFromPlateToBowl",
+          "policy": "Qwen3GR00T",
+          "method": "ahs",
+          "sr_percent": 60.0
+        },
+        {
+          "task": "PnPNovelFromPlateToBowl",
+          "policy": "pi0.5",
+          "method": "base",
+          "sr_percent": 40.0
+        },
+        {
+          "task": "PnPNovelFromPlateToBowl",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "sr_percent": 44.0
+        },
+        {
+          "task": "PnPNovelFromPlateToCardboardbox",
+          "policy": "QwenFAST",
+          "method": "base",
+          "sr_percent": 30.0
+        },
+        {
+          "task": "PnPNovelFromPlateToCardboardbox",
+          "policy": "QwenPI",
+          "method": "base",
+          "sr_percent": 40.0
+        },
+        {
+          "task": "PnPNovelFromPlateToCardboardbox",
+          "policy": "GR00T N1.5",
+          "method": "base",
+          "sr_percent": 40.0
+        },
+        {
+          "task": "PnPNovelFromPlateToCardboardbox",
+          "policy": "GR00T N1.5",
+          "method": "ahs",
+          "sr_percent": 48.0
+        },
+        {
+          "task": "PnPNovelFromPlateToCardboardbox",
+          "policy": "GR00T N1.6",
+          "method": "base",
+          "sr_percent": 43.5
+        },
+        {
+          "task": "PnPNovelFromPlateToCardboardbox",
+          "policy": "GR00T N1.6",
+          "method": "ahs",
+          "sr_percent": 58.0
+        },
+        {
+          "task": "PnPNovelFromPlateToCardboardbox",
+          "policy": "Qwen3GR00T",
+          "method": "base",
+          "sr_percent": 50.0
+        },
+        {
+          "task": "PnPNovelFromPlateToCardboardbox",
+          "policy": "Qwen3GR00T",
+          "method": "ahs",
+          "sr_percent": 54.0
+        },
+        {
+          "task": "PnPNovelFromPlateToCardboardbox",
+          "policy": "pi0.5",
+          "method": "base",
+          "sr_percent": 28.0
+        },
+        {
+          "task": "PnPNovelFromPlateToCardboardbox",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "sr_percent": 30.0
+        },
+        {
+          "task": "PnPNovelFromPlateToPan",
+          "policy": "QwenFAST",
+          "method": "base",
+          "sr_percent": 48.0
+        },
+        {
+          "task": "PnPNovelFromPlateToPan",
+          "policy": "QwenPI",
+          "method": "base",
+          "sr_percent": 36.0
+        },
+        {
+          "task": "PnPNovelFromPlateToPan",
+          "policy": "GR00T N1.5",
+          "method": "base",
+          "sr_percent": 44.0
+        },
+        {
+          "task": "PnPNovelFromPlateToPan",
+          "policy": "GR00T N1.5",
+          "method": "ahs",
+          "sr_percent": 48.0
+        },
+        {
+          "task": "PnPNovelFromPlateToPan",
+          "policy": "GR00T N1.6",
+          "method": "base",
+          "sr_percent": 51.0
+        },
+        {
+          "task": "PnPNovelFromPlateToPan",
+          "policy": "GR00T N1.6",
+          "method": "ahs",
+          "sr_percent": 68.0
+        },
+        {
+          "task": "PnPNovelFromPlateToPan",
+          "policy": "Qwen3GR00T",
+          "method": "base",
+          "sr_percent": 54.0
+        },
+        {
+          "task": "PnPNovelFromPlateToPan",
+          "policy": "Qwen3GR00T",
+          "method": "ahs",
+          "sr_percent": 54.0
+        },
+        {
+          "task": "PnPNovelFromPlateToPan",
+          "policy": "pi0.5",
+          "method": "base",
+          "sr_percent": 32.0
+        },
+        {
+          "task": "PnPNovelFromPlateToPan",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "sr_percent": 36.0
+        },
+        {
+          "task": "PnPNovelFromPlateToPlate",
+          "policy": "QwenFAST",
+          "method": "base",
+          "sr_percent": 50.0
+        },
+        {
+          "task": "PnPNovelFromPlateToPlate",
+          "policy": "QwenPI",
+          "method": "base",
+          "sr_percent": 48.0
+        },
+        {
+          "task": "PnPNovelFromPlateToPlate",
+          "policy": "GR00T N1.5",
+          "method": "base",
+          "sr_percent": 66.0
+        },
+        {
+          "task": "PnPNovelFromPlateToPlate",
+          "policy": "GR00T N1.5",
+          "method": "ahs",
+          "sr_percent": 74.0
+        },
+        {
+          "task": "PnPNovelFromPlateToPlate",
+          "policy": "GR00T N1.6",
+          "method": "base",
+          "sr_percent": 78.7
+        },
+        {
+          "task": "PnPNovelFromPlateToPlate",
+          "policy": "GR00T N1.6",
+          "method": "ahs",
+          "sr_percent": 82.0
+        },
+        {
+          "task": "PnPNovelFromPlateToPlate",
+          "policy": "Qwen3GR00T",
+          "method": "base",
+          "sr_percent": 70.0
+        },
+        {
+          "task": "PnPNovelFromPlateToPlate",
+          "policy": "Qwen3GR00T",
+          "method": "ahs",
+          "sr_percent": 74.0
+        },
+        {
+          "task": "PnPNovelFromPlateToPlate",
+          "policy": "pi0.5",
+          "method": "base",
+          "sr_percent": 54.0
+        },
+        {
+          "task": "PnPNovelFromPlateToPlate",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "sr_percent": 54.0
+        },
+        {
+          "task": "PnPNovelFromTrayToCardboardbox",
+          "policy": "QwenFAST",
+          "method": "base",
+          "sr_percent": 28.0
+        },
+        {
+          "task": "PnPNovelFromTrayToCardboardbox",
+          "policy": "QwenPI",
+          "method": "base",
+          "sr_percent": 34.0
+        },
+        {
+          "task": "PnPNovelFromTrayToCardboardbox",
+          "policy": "GR00T N1.5",
+          "method": "base",
+          "sr_percent": 44.0
+        },
+        {
+          "task": "PnPNovelFromTrayToCardboardbox",
+          "policy": "GR00T N1.5",
+          "method": "ahs",
+          "sr_percent": 52.0
+        },
+        {
+          "task": "PnPNovelFromTrayToCardboardbox",
+          "policy": "GR00T N1.6",
+          "method": "base",
+          "sr_percent": 51.5
+        },
+        {
+          "task": "PnPNovelFromTrayToCardboardbox",
+          "policy": "GR00T N1.6",
+          "method": "ahs",
+          "sr_percent": 48.0
+        },
+        {
+          "task": "PnPNovelFromTrayToCardboardbox",
+          "policy": "Qwen3GR00T",
+          "method": "base",
+          "sr_percent": 38.0
+        },
+        {
+          "task": "PnPNovelFromTrayToCardboardbox",
+          "policy": "Qwen3GR00T",
+          "method": "ahs",
+          "sr_percent": 56.0
+        },
+        {
+          "task": "PnPNovelFromTrayToCardboardbox",
+          "policy": "pi0.5",
+          "method": "base",
+          "sr_percent": 48.0
+        },
+        {
+          "task": "PnPNovelFromTrayToCardboardbox",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "sr_percent": 50.0
+        },
+        {
+          "task": "PnPNovelFromTrayToPlate",
+          "policy": "QwenFAST",
+          "method": "base",
+          "sr_percent": 34.0
+        },
+        {
+          "task": "PnPNovelFromTrayToPlate",
+          "policy": "QwenPI",
+          "method": "base",
+          "sr_percent": 64.0
+        },
+        {
+          "task": "PnPNovelFromTrayToPlate",
+          "policy": "GR00T N1.5",
+          "method": "base",
+          "sr_percent": 50.0
+        },
+        {
+          "task": "PnPNovelFromTrayToPlate",
+          "policy": "GR00T N1.5",
+          "method": "ahs",
+          "sr_percent": 60.0
+        },
+        {
+          "task": "PnPNovelFromTrayToPlate",
+          "policy": "GR00T N1.6",
+          "method": "base",
+          "sr_percent": 71.0
+        },
+        {
+          "task": "PnPNovelFromTrayToPlate",
+          "policy": "GR00T N1.6",
+          "method": "ahs",
+          "sr_percent": 68.0
+        },
+        {
+          "task": "PnPNovelFromTrayToPlate",
+          "policy": "Qwen3GR00T",
+          "method": "base",
+          "sr_percent": 56.0
+        },
+        {
+          "task": "PnPNovelFromTrayToPlate",
+          "policy": "Qwen3GR00T",
+          "method": "ahs",
+          "sr_percent": 62.0
+        },
+        {
+          "task": "PnPNovelFromTrayToPlate",
+          "policy": "pi0.5",
+          "method": "base",
+          "sr_percent": 40.0
+        },
+        {
+          "task": "PnPNovelFromTrayToPlate",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "sr_percent": 40.0
+        },
+        {
+          "task": "PnPNovelFromTrayToPot",
+          "policy": "QwenFAST",
+          "method": "base",
+          "sr_percent": 46.0
+        },
+        {
+          "task": "PnPNovelFromTrayToPot",
+          "policy": "QwenPI",
+          "method": "base",
+          "sr_percent": 44.0
+        },
+        {
+          "task": "PnPNovelFromTrayToPot",
+          "policy": "GR00T N1.5",
+          "method": "base",
+          "sr_percent": 46.0
+        },
+        {
+          "task": "PnPNovelFromTrayToPot",
+          "policy": "GR00T N1.5",
+          "method": "ahs",
+          "sr_percent": 50.0
+        },
+        {
+          "task": "PnPNovelFromTrayToPot",
+          "policy": "GR00T N1.6",
+          "method": "base",
+          "sr_percent": 64.5
+        },
+        {
+          "task": "PnPNovelFromTrayToPot",
+          "policy": "GR00T N1.6",
+          "method": "ahs",
+          "sr_percent": 64.0
+        },
+        {
+          "task": "PnPNovelFromTrayToPot",
+          "policy": "Qwen3GR00T",
+          "method": "base",
+          "sr_percent": 50.0
+        },
+        {
+          "task": "PnPNovelFromTrayToPot",
+          "policy": "Qwen3GR00T",
+          "method": "ahs",
+          "sr_percent": 66.0
+        },
+        {
+          "task": "PnPNovelFromTrayToPot",
+          "policy": "pi0.5",
+          "method": "base",
+          "sr_percent": 54.0
+        },
+        {
+          "task": "PnPNovelFromTrayToPot",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "sr_percent": 54.0
+        },
+        {
+          "task": "PnPNovelFromTrayToTieredbasket",
+          "policy": "QwenFAST",
+          "method": "base",
+          "sr_percent": 36.0
+        },
+        {
+          "task": "PnPNovelFromTrayToTieredbasket",
+          "policy": "QwenPI",
+          "method": "base",
+          "sr_percent": 50.0
+        },
+        {
+          "task": "PnPNovelFromTrayToTieredbasket",
+          "policy": "GR00T N1.5",
+          "method": "base",
+          "sr_percent": 44.0
+        },
+        {
+          "task": "PnPNovelFromTrayToTieredbasket",
+          "policy": "GR00T N1.5",
+          "method": "ahs",
+          "sr_percent": 38.0
+        },
+        {
+          "task": "PnPNovelFromTrayToTieredbasket",
+          "policy": "GR00T N1.6",
+          "method": "base",
+          "sr_percent": 57.0
+        },
+        {
+          "task": "PnPNovelFromTrayToTieredbasket",
+          "policy": "GR00T N1.6",
+          "method": "ahs",
+          "sr_percent": 56.0
+        },
+        {
+          "task": "PnPNovelFromTrayToTieredbasket",
+          "policy": "Qwen3GR00T",
+          "method": "base",
+          "sr_percent": 36.0
+        },
+        {
+          "task": "PnPNovelFromTrayToTieredbasket",
+          "policy": "Qwen3GR00T",
+          "method": "ahs",
+          "sr_percent": 56.0
+        },
+        {
+          "task": "PnPNovelFromTrayToTieredbasket",
+          "policy": "pi0.5",
+          "method": "base",
+          "sr_percent": 34.0
+        },
+        {
+          "task": "PnPNovelFromTrayToTieredbasket",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "sr_percent": 36.0
+        },
+        {
+          "task": "PnPNovelFromTrayToTieredshelf",
+          "policy": "QwenFAST",
+          "method": "base",
+          "sr_percent": 16.0
+        },
+        {
+          "task": "PnPNovelFromTrayToTieredshelf",
+          "policy": "QwenPI",
+          "method": "base",
+          "sr_percent": 28.0
+        },
+        {
+          "task": "PnPNovelFromTrayToTieredshelf",
+          "policy": "GR00T N1.5",
+          "method": "base",
+          "sr_percent": 34.0
+        },
+        {
+          "task": "PnPNovelFromTrayToTieredshelf",
+          "policy": "GR00T N1.5",
+          "method": "ahs",
+          "sr_percent": 38.0
+        },
+        {
+          "task": "PnPNovelFromTrayToTieredshelf",
+          "policy": "GR00T N1.6",
+          "method": "base",
+          "sr_percent": 31.5
+        },
+        {
+          "task": "PnPNovelFromTrayToTieredshelf",
+          "policy": "GR00T N1.6",
+          "method": "ahs",
+          "sr_percent": 34.0
+        },
+        {
+          "task": "PnPNovelFromTrayToTieredshelf",
+          "policy": "Qwen3GR00T",
+          "method": "base",
+          "sr_percent": 16.0
+        },
+        {
+          "task": "PnPNovelFromTrayToTieredshelf",
+          "policy": "Qwen3GR00T",
+          "method": "ahs",
+          "sr_percent": 44.0
+        },
+        {
+          "task": "PnPNovelFromTrayToTieredshelf",
+          "policy": "pi0.5",
+          "method": "base",
+          "sr_percent": 24.0
+        },
+        {
+          "task": "PnPNovelFromTrayToTieredshelf",
+          "policy": "pi0.5",
+          "method": "ahs",
+          "sr_percent": 28.0
+        }
+      ]
+    },
+    "table11": {
+      "page": 23,
+      "rows": [
+        {
+          "benchmark": "RoboTwin2.0",
+          "method": "fixed20",
+          "sr_percent": 14.84,
+          "calls_ep": 25.96,
+          "policy_infer_s_ep": 2.75,
+          "total_infer_s_ep": 2.75,
+          "wall_s_ep": 54.33
+        },
+        {
+          "benchmark": "RoboTwin2.0",
+          "method": "jerk_min",
+          "sr_percent": 14.06,
+          "calls_ep": 21.14,
+          "policy_infer_s_ep": 2.28,
+          "total_infer_s_ep": 2.28,
+          "wall_s_ep": 52.01
+        },
+        {
+          "benchmark": "RoboTwin2.0",
+          "method": "ema_qmix",
+          "sr_percent": 10.94,
+          "calls_ep": 19.72,
+          "policy_infer_s_ep": 2.05,
+          "total_infer_s_ep": 2.07,
+          "wall_s_ep": 46.72
+        },
+        {
+          "benchmark": "RoboTwin2.0",
+          "method": "ahs",
+          "sr_percent": 15.63,
+          "calls_ep": 20.71,
+          "policy_infer_s_ep": 2.26,
+          "total_infer_s_ep": 2.28,
+          "wall_s_ep": 53.47
+        },
+        {
+          "benchmark": "RoboTwin2.0",
+          "method": "instantaneous_historical",
+          "sr_percent": 13.28,
+          "calls_ep": 19.58,
+          "policy_infer_s_ep": null,
+          "total_infer_s_ep": null,
+          "wall_s_ep": null
+        },
+        {
+          "benchmark": "RoboCasa GR1 Tabletop",
+          "policy": "Qwen3GR00T",
+          "method": "base",
+          "sr_percent": 47.83
+        },
+        {
+          "benchmark": "RoboCasa GR1 Tabletop",
+          "policy": "Qwen3GR00T",
+          "method": "aac_core",
+          "sr_percent": 52.58
+        },
+        {
+          "benchmark": "RoboCasa GR1 Tabletop",
+          "policy": "Qwen3GR00T",
+          "method": "ahs",
+          "sr_percent": 57.5
+        }
+      ]
+    },
+    "table12": {
+      "page": 24,
+      "rows": [
+        {
+          "cohort": "robotwin50",
+          "method": "base",
+          "calls_ep": 8,
+          "policy_infer_s_ep": 0.97,
+          "wall_s_ep": 38.19
+        },
+        {
+          "cohort": "robotwin50",
+          "method": "ahs",
+          "calls_ep": 14.5,
+          "policy_infer_s_ep": 1.55,
+          "wall_s_ep": 36.83
+        },
+        {
+          "cohort": "local_qha_runtime",
+          "method": "ahs_only",
+          "calls_ep": 33.77,
+          "policy_infer_s_ep": 3.29,
+          "wall_s_ep": 68.6
+        },
+        {
+          "cohort": "local_qha_runtime",
+          "method": "qha_only",
+          "calls_ep": 29.81,
+          "policy_infer_s_ep": 18.87,
+          "wall_s_ep": 81.53
+        },
+        {
+          "cohort": "local_qha_runtime",
+          "method": "ahs_qha",
+          "calls_ep": 31.43,
+          "policy_infer_s_ep": 19.88,
+          "wall_s_ep": 83.32
+        }
+      ],
+      "note": "Local QHA runtime is a separate cohort from table2b/table7 success rates."
+    },
+    "table13": {
+      "page": 25,
+      "rows": [
+        {
+          "setting": "hard",
+          "task": "all",
+          "method": "sync_fixed",
+          "sr_0_percent": 19.5,
+          "sr_100_percent": 19.5,
+          "sr_200_percent": 19.25,
+          "wait_percent": 3.77,
+          "wait_s_ep": 4.432,
+          "calls_ep": 12.89,
+          "infer_s_ep": 5.04,
+          "mean_age_s": 5.02,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "hard",
+          "task": "all",
+          "method": "sync_ahs",
+          "sr_0_percent": 26.25,
+          "sr_100_percent": 24.25,
+          "sr_200_percent": 23.75,
+          "wait_percent": 6.8,
+          "wait_s_ep": 7.893,
+          "calls_ep": 22.95,
+          "infer_s_ep": 8.59,
+          "mean_age_s": 3.0,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "hard",
+          "task": "all",
+          "method": "rtc_fixed",
+          "sr_0_percent": 23.0,
+          "sr_100_percent": 21.5,
+          "sr_200_percent": 22.0,
+          "wait_percent": 0.31,
+          "wait_s_ep": 0.344,
+          "calls_ep": 13.32,
+          "infer_s_ep": 6.47,
+          "mean_age_s": 4.92,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "hard",
+          "task": "all",
+          "method": "rtc_ahs",
+          "sr_0_percent": 26.5,
+          "sr_100_percent": 25.75,
+          "sr_200_percent": 26.75,
+          "wait_percent": 0.31,
+          "wait_s_ep": 0.344,
+          "calls_ep": 24.3,
+          "infer_s_ep": 10.62,
+          "mean_age_s": 3.07,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "hard",
+          "task": "place_a2b_left",
+          "method": "sync_fixed",
+          "sr_0_percent": 15.0,
+          "sr_100_percent": 21.0,
+          "sr_200_percent": 16.0,
+          "wait_percent": 3.37,
+          "wait_s_ep": 3.106,
+          "calls_ep": 9.03,
+          "infer_s_ep": 3.29,
+          "mean_age_s": 5.35,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "hard",
+          "task": "place_a2b_left",
+          "method": "sync_ahs",
+          "sr_0_percent": 20.0,
+          "sr_100_percent": 16.0,
+          "sr_200_percent": 20.0,
+          "wait_percent": 5.92,
+          "wait_s_ep": 5.79,
+          "calls_ep": 16.83,
+          "infer_s_ep": 6.21,
+          "mean_age_s": 3.3,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "hard",
+          "task": "place_a2b_left",
+          "method": "rtc_fixed",
+          "sr_0_percent": 26.0,
+          "sr_100_percent": 22.0,
+          "sr_200_percent": 22.0,
+          "wait_percent": 0.41,
+          "wait_s_ep": 0.344,
+          "calls_ep": 9.53,
+          "infer_s_ep": 4.09,
+          "mean_age_s": 5.15,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "hard",
+          "task": "place_a2b_left",
+          "method": "rtc_ahs",
+          "sr_0_percent": 22.0,
+          "sr_100_percent": 21.0,
+          "sr_200_percent": 22.0,
+          "wait_percent": 0.37,
+          "wait_s_ep": 0.344,
+          "calls_ep": 17.94,
+          "infer_s_ep": 7.28,
+          "mean_age_s": 3.37,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "hard",
+          "task": "place_bread_basket",
+          "method": "sync_fixed",
+          "sr_0_percent": 26.0,
+          "sr_100_percent": 25.0,
+          "sr_200_percent": 25.0,
+          "wait_percent": 3.2,
+          "wait_s_ep": 5.246,
+          "calls_ep": 15.25,
+          "infer_s_ep": 6.12,
+          "mean_age_s": 5.77,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "hard",
+          "task": "place_bread_basket",
+          "method": "sync_ahs",
+          "sr_0_percent": 38.0,
+          "sr_100_percent": 34.0,
+          "sr_200_percent": 32.0,
+          "wait_percent": 6.19,
+          "wait_s_ep": 9.409,
+          "calls_ep": 27.36,
+          "infer_s_ep": 10.14,
+          "mean_age_s": 3.2,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "hard",
+          "task": "place_bread_basket",
+          "method": "rtc_fixed",
+          "sr_0_percent": 28.0,
+          "sr_100_percent": 29.0,
+          "sr_200_percent": 29.0,
+          "wait_percent": 0.22,
+          "wait_s_ep": 0.344,
+          "calls_ep": 15.61,
+          "infer_s_ep": 7.8,
+          "mean_age_s": 5.68,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "hard",
+          "task": "place_bread_basket",
+          "method": "rtc_ahs",
+          "sr_0_percent": 37.0,
+          "sr_100_percent": 31.0,
+          "sr_200_percent": 37.0,
+          "wait_percent": 0.24,
+          "wait_s_ep": 0.344,
+          "calls_ep": 28.68,
+          "infer_s_ep": 12.6,
+          "mean_age_s": 3.38,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "hard",
+          "task": "place_bread_skillet",
+          "method": "sync_fixed",
+          "sr_0_percent": 13.0,
+          "sr_100_percent": 9.0,
+          "sr_200_percent": 12.0,
+          "wait_percent": 5.15,
+          "wait_s_ep": 4.097,
+          "calls_ep": 11.91,
+          "infer_s_ep": 4.51,
+          "mean_age_s": 3.89,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "hard",
+          "task": "place_bread_skillet",
+          "method": "sync_ahs",
+          "sr_0_percent": 13.0,
+          "sr_100_percent": 13.0,
+          "sr_200_percent": 12.0,
+          "wait_percent": 8.56,
+          "wait_s_ep": 6.994,
+          "calls_ep": 20.33,
+          "infer_s_ep": 7.06,
+          "mean_age_s": 2.58,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "hard",
+          "task": "place_bread_skillet",
+          "method": "rtc_fixed",
+          "sr_0_percent": 13.0,
+          "sr_100_percent": 12.0,
+          "sr_200_percent": 10.0,
+          "wait_percent": 0.45,
+          "wait_s_ep": 0.346,
+          "calls_ep": 12.35,
+          "infer_s_ep": 5.59,
+          "mean_age_s": 3.81,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "hard",
+          "task": "place_bread_skillet",
+          "method": "rtc_ahs",
+          "sr_0_percent": 15.0,
+          "sr_100_percent": 16.0,
+          "sr_200_percent": 13.0,
+          "wait_percent": 0.45,
+          "wait_s_ep": 0.345,
+          "calls_ep": 21.71,
+          "infer_s_ep": 8.43,
+          "mean_age_s": 2.54,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "hard",
+          "task": "place_can_basket",
+          "method": "sync_fixed",
+          "sr_0_percent": 24.0,
+          "sr_100_percent": 23.0,
+          "sr_200_percent": 24.0,
+          "wait_percent": 3.9,
+          "wait_s_ep": 5.28,
+          "calls_ep": 15.35,
+          "infer_s_ep": 6.27,
+          "mean_age_s": 5.08,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "hard",
+          "task": "place_can_basket",
+          "method": "sync_ahs",
+          "sr_0_percent": 34.0,
+          "sr_100_percent": 34.0,
+          "sr_200_percent": 31.0,
+          "wait_percent": 7.07,
+          "wait_s_ep": 9.381,
+          "calls_ep": 27.27,
+          "infer_s_ep": 10.95,
+          "mean_age_s": 2.93,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "hard",
+          "task": "place_can_basket",
+          "method": "rtc_fixed",
+          "sr_0_percent": 25.0,
+          "sr_100_percent": 23.0,
+          "sr_200_percent": 27.0,
+          "wait_percent": 0.27,
+          "wait_s_ep": 0.344,
+          "calls_ep": 15.78,
+          "infer_s_ep": 8.39,
+          "mean_age_s": 5.02,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "hard",
+          "task": "place_can_basket",
+          "method": "rtc_ahs",
+          "sr_0_percent": 32.0,
+          "sr_100_percent": 35.0,
+          "sr_200_percent": 35.0,
+          "wait_percent": 0.27,
+          "wait_s_ep": 0.344,
+          "calls_ep": 28.86,
+          "infer_s_ep": 14.19,
+          "mean_age_s": 3.01,
+          "cost_delay_ms": 200
+        }
+      ]
+    },
+    "table14": {
+      "page": 26,
+      "rows": [
+        {
+          "setting": "easy",
+          "task": "all",
+          "method": "sync_fixed",
+          "sr_0_percent": 38.0,
+          "sr_100_percent": 35.5,
+          "sr_200_percent": 37.0,
+          "wait_percent": 3.9,
+          "wait_s_ep": 3.856,
+          "calls_ep": 11.21,
+          "infer_s_ep": 4.38,
+          "mean_age_s": 5.12,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "easy",
+          "task": "all",
+          "method": "sync_ahs",
+          "sr_0_percent": 46.0,
+          "sr_100_percent": 46.25,
+          "sr_200_percent": 44.75,
+          "wait_percent": 6.63,
+          "wait_s_ep": 6.31,
+          "calls_ep": 18.35,
+          "infer_s_ep": 6.9,
+          "mean_age_s": 3.16,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "easy",
+          "task": "all",
+          "method": "rtc_fixed",
+          "sr_0_percent": 38.75,
+          "sr_100_percent": 40.25,
+          "sr_200_percent": 39.0,
+          "wait_percent": 0.37,
+          "wait_s_ep": 0.344,
+          "calls_ep": 11.5,
+          "infer_s_ep": 5.57,
+          "mean_age_s": 5.0,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "easy",
+          "task": "all",
+          "method": "rtc_ahs",
+          "sr_0_percent": 46.0,
+          "sr_100_percent": 48.5,
+          "sr_200_percent": 42.75,
+          "wait_percent": 0.37,
+          "wait_s_ep": 0.344,
+          "calls_ep": 20.32,
+          "infer_s_ep": 8.8,
+          "mean_age_s": 3.18,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "easy",
+          "task": "place_a2b_left",
+          "method": "sync_fixed",
+          "sr_0_percent": 49.0,
+          "sr_100_percent": 45.0,
+          "sr_200_percent": 50.0,
+          "wait_percent": 3.37,
+          "wait_s_ep": 2.401,
+          "calls_ep": 6.98,
+          "infer_s_ep": 2.48,
+          "mean_age_s": 5.65,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "easy",
+          "task": "place_a2b_left",
+          "method": "sync_ahs",
+          "sr_0_percent": 54.0,
+          "sr_100_percent": 58.0,
+          "sr_200_percent": 56.0,
+          "wait_percent": 5.86,
+          "wait_s_ep": 4.107,
+          "calls_ep": 11.94,
+          "infer_s_ep": 4.25,
+          "mean_age_s": 3.41,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "easy",
+          "task": "place_a2b_left",
+          "method": "rtc_fixed",
+          "sr_0_percent": 50.0,
+          "sr_100_percent": 51.0,
+          "sr_200_percent": 50.0,
+          "wait_percent": 0.51,
+          "wait_s_ep": 0.344,
+          "calls_ep": 7.55,
+          "infer_s_ep": 3.36,
+          "mean_age_s": 5.44,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "easy",
+          "task": "place_a2b_left",
+          "method": "rtc_ahs",
+          "sr_0_percent": 52.0,
+          "sr_100_percent": 57.0,
+          "sr_200_percent": 57.0,
+          "wait_percent": 0.51,
+          "wait_s_ep": 0.344,
+          "calls_ep": 12.83,
+          "infer_s_ep": 5.21,
+          "mean_age_s": 3.51,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "easy",
+          "task": "place_bread_basket",
+          "method": "sync_fixed",
+          "sr_0_percent": 40.0,
+          "sr_100_percent": 35.0,
+          "sr_200_percent": 35.0,
+          "wait_percent": 3.41,
+          "wait_s_ep": 4.548,
+          "calls_ep": 13.22,
+          "infer_s_ep": 5.29,
+          "mean_age_s": 5.51,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "easy",
+          "task": "place_bread_basket",
+          "method": "sync_ahs",
+          "sr_0_percent": 47.0,
+          "sr_100_percent": 47.0,
+          "sr_200_percent": 49.0,
+          "wait_percent": 6.1,
+          "wait_s_ep": 7.317,
+          "calls_ep": 21.27,
+          "infer_s_ep": 8.19,
+          "mean_age_s": 3.28,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "easy",
+          "task": "place_bread_basket",
+          "method": "rtc_fixed",
+          "sr_0_percent": 41.0,
+          "sr_100_percent": 42.0,
+          "sr_200_percent": 41.0,
+          "wait_percent": 0.28,
+          "wait_s_ep": 0.344,
+          "calls_ep": 13.19,
+          "infer_s_ep": 6.56,
+          "mean_age_s": 5.48,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "easy",
+          "task": "place_bread_basket",
+          "method": "rtc_ahs",
+          "sr_0_percent": 46.0,
+          "sr_100_percent": 48.0,
+          "sr_200_percent": 41.0,
+          "wait_percent": 0.29,
+          "wait_s_ep": 0.344,
+          "calls_ep": 24.49,
+          "infer_s_ep": 10.41,
+          "mean_age_s": 3.33,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "easy",
+          "task": "place_bread_skillet",
+          "method": "sync_fixed",
+          "sr_0_percent": 26.0,
+          "sr_100_percent": 26.0,
+          "sr_200_percent": 27.0,
+          "wait_percent": 4.98,
+          "wait_s_ep": 3.643,
+          "calls_ep": 10.59,
+          "infer_s_ep": 4.02,
+          "mean_age_s": 4.25,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "easy",
+          "task": "place_bread_skillet",
+          "method": "sync_ahs",
+          "sr_0_percent": 36.0,
+          "sr_100_percent": 33.0,
+          "sr_200_percent": 29.0,
+          "wait_percent": 7.86,
+          "wait_s_ep": 5.853,
+          "calls_ep": 17.02,
+          "infer_s_ep": 6.0,
+          "mean_age_s": 2.81,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "easy",
+          "task": "place_bread_skillet",
+          "method": "rtc_fixed",
+          "sr_0_percent": 25.0,
+          "sr_100_percent": 31.0,
+          "sr_200_percent": 21.0,
+          "wait_percent": 0.48,
+          "wait_s_ep": 0.345,
+          "calls_ep": 11.41,
+          "infer_s_ep": 5.18,
+          "mean_age_s": 4.02,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "easy",
+          "task": "place_bread_skillet",
+          "method": "rtc_ahs",
+          "sr_0_percent": 39.0,
+          "sr_100_percent": 39.0,
+          "sr_200_percent": 34.0,
+          "wait_percent": 0.51,
+          "wait_s_ep": 0.345,
+          "calls_ep": 17.39,
+          "infer_s_ep": 7.0,
+          "mean_age_s": 2.9,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "easy",
+          "task": "place_can_basket",
+          "method": "sync_fixed",
+          "sr_0_percent": 37.0,
+          "sr_100_percent": 36.0,
+          "sr_200_percent": 36.0,
+          "wait_percent": 4.12,
+          "wait_s_ep": 4.832,
+          "calls_ep": 14.05,
+          "infer_s_ep": 5.75,
+          "mean_age_s": 5.09,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "easy",
+          "task": "place_can_basket",
+          "method": "sync_ahs",
+          "sr_0_percent": 47.0,
+          "sr_100_percent": 47.0,
+          "sr_200_percent": 45.0,
+          "wait_percent": 6.84,
+          "wait_s_ep": 7.964,
+          "calls_ep": 23.15,
+          "infer_s_ep": 9.16,
+          "mean_age_s": 3.12,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "easy",
+          "task": "place_can_basket",
+          "method": "rtc_fixed",
+          "sr_0_percent": 39.0,
+          "sr_100_percent": 37.0,
+          "sr_200_percent": 44.0,
+          "wait_percent": 0.33,
+          "wait_s_ep": 0.344,
+          "calls_ep": 13.83,
+          "infer_s_ep": 7.17,
+          "mean_age_s": 5.06,
+          "cost_delay_ms": 200
+        },
+        {
+          "setting": "easy",
+          "task": "place_can_basket",
+          "method": "rtc_ahs",
+          "sr_0_percent": 47.0,
+          "sr_100_percent": 50.0,
+          "sr_200_percent": 39.0,
+          "wait_percent": 0.3,
+          "wait_s_ep": 0.344,
+          "calls_ep": 26.57,
+          "infer_s_ep": 12.6,
+          "mean_age_s": 3.0,
+          "cost_delay_ms": 200
+        }
+      ]
+    },
+    "table15": {
+      "page": 27,
+      "rows": [
+        {
+          "setting": "easy",
+          "delay_ms": 0,
+          "method": "sync_fixed",
+          "wait_percent": 1.67,
+          "wait_s_ep": 1.6,
+          "calls_ep": 11.11,
+          "infer_s_ep": 4.32,
+          "mean_age_s": 4.93
+        },
+        {
+          "setting": "easy",
+          "delay_ms": 0,
+          "method": "sync_ahs",
+          "wait_percent": 2.87,
+          "wait_s_ep": 2.614,
+          "calls_ep": 18.15,
+          "infer_s_ep": 6.78,
+          "mean_age_s": 3.01
+        },
+        {
+          "setting": "easy",
+          "delay_ms": 0,
+          "method": "rtc_fixed",
+          "wait_percent": 0.16,
+          "wait_s_ep": 0.147,
+          "calls_ep": 11.2,
+          "infer_s_ep": 5.38,
+          "mean_age_s": 5.0
+        },
+        {
+          "setting": "easy",
+          "delay_ms": 0,
+          "method": "rtc_ahs",
+          "wait_percent": 0.16,
+          "wait_s_ep": 0.147,
+          "calls_ep": 17.86,
+          "infer_s_ep": 7.81,
+          "mean_age_s": 3.24
+        },
+        {
+          "setting": "easy",
+          "delay_ms": 100,
+          "method": "sync_fixed",
+          "wait_percent": 2.82,
+          "wait_s_ep": 2.755,
+          "calls_ep": 11.29,
+          "infer_s_ep": 4.37,
+          "mean_age_s": 4.98
+        },
+        {
+          "setting": "easy",
+          "delay_ms": 100,
+          "method": "sync_ahs",
+          "wait_percent": 4.8,
+          "wait_s_ep": 4.384,
+          "calls_ep": 17.97,
+          "infer_s_ep": 6.6,
+          "mean_age_s": 3.08
+        },
+        {
+          "setting": "easy",
+          "delay_ms": 100,
+          "method": "rtc_fixed",
+          "wait_percent": 0.26,
+          "wait_s_ep": 0.244,
+          "calls_ep": 11.42,
+          "infer_s_ep": 5.45,
+          "mean_age_s": 4.97
+        },
+        {
+          "setting": "easy",
+          "delay_ms": 100,
+          "method": "rtc_ahs",
+          "wait_percent": 0.28,
+          "wait_s_ep": 0.244,
+          "calls_ep": 18.73,
+          "infer_s_ep": 8.09,
+          "mean_age_s": 3.12
+        },
+        {
+          "setting": "hard",
+          "delay_ms": 0,
+          "method": "sync_fixed",
+          "wait_percent": 1.6,
+          "wait_s_ep": 1.853,
+          "calls_ep": 12.87,
+          "infer_s_ep": 5.14,
+          "mean_age_s": 4.84
+        },
+        {
+          "setting": "hard",
+          "delay_ms": 0,
+          "method": "sync_ahs",
+          "wait_percent": 2.93,
+          "wait_s_ep": 3.244,
+          "calls_ep": 22.53,
+          "infer_s_ep": 8.37,
+          "mean_age_s": 2.85
+        },
+        {
+          "setting": "hard",
+          "delay_ms": 0,
+          "method": "rtc_fixed",
+          "wait_percent": 0.13,
+          "wait_s_ep": 0.146,
+          "calls_ep": 12.84,
+          "infer_s_ep": 6.31,
+          "mean_age_s": 4.99
+        },
+        {
+          "setting": "hard",
+          "delay_ms": 0,
+          "method": "rtc_ahs",
+          "wait_percent": 0.14,
+          "wait_s_ep": 0.147,
+          "calls_ep": 22.23,
+          "infer_s_ep": 9.83,
+          "mean_age_s": 3.01
+        },
+        {
+          "setting": "hard",
+          "delay_ms": 100,
+          "method": "sync_fixed",
+          "wait_percent": 2.72,
+          "wait_s_ep": 3.168,
+          "calls_ep": 12.99,
+          "infer_s_ep": 5.12,
+          "mean_age_s": 4.89
+        },
+        {
+          "setting": "hard",
+          "delay_ms": 100,
+          "method": "sync_ahs",
+          "wait_percent": 4.85,
+          "wait_s_ep": 5.523,
+          "calls_ep": 22.64,
+          "infer_s_ep": 8.39,
+          "mean_age_s": 2.93
+        },
+        {
+          "setting": "hard",
+          "delay_ms": 100,
+          "method": "rtc_fixed",
+          "wait_percent": 0.22,
+          "wait_s_ep": 0.244,
+          "calls_ep": 13.34,
+          "infer_s_ep": 6.64,
+          "mean_age_s": 4.84
+        },
+        {
+          "setting": "hard",
+          "delay_ms": 100,
+          "method": "rtc_ahs",
+          "wait_percent": 0.22,
+          "wait_s_ep": 0.244,
+          "calls_ep": 24.05,
+          "infer_s_ep": 10.49,
+          "mean_age_s": 2.98
+        }
+      ]
+    },
+    "table16": {
+      "page": 28,
+      "rows": [
+        {
+          "parameter": "rho",
+          "tested": 0.95,
+          "easy_sr_percent": 46.88,
+          "hard_sr_percent": 26.75,
+          "overall_sr_percent": 36.81
+        },
+        {
+          "parameter": "rho",
+          "tested": 0.995,
+          "easy_sr_percent": 46.5,
+          "hard_sr_percent": 25.88,
+          "overall_sr_percent": 36.19
+        },
+        {
+          "parameter": "eta",
+          "tested": 0.5,
+          "easy_sr_percent": 45.38,
+          "hard_sr_percent": 24.38,
+          "overall_sr_percent": 34.88
+        },
+        {
+          "parameter": "eta",
+          "tested": 2,
+          "easy_sr_percent": 47.38,
+          "hard_sr_percent": 26.88,
+          "overall_sr_percent": 37.13
+        },
+        {
+          "parameter": "sigma",
+          "tested": 5,
+          "easy_sr_percent": 45.5,
+          "hard_sr_percent": 26.13,
+          "overall_sr_percent": 35.81
+        },
+        {
+          "parameter": "sigma",
+          "tested": 20,
+          "easy_sr_percent": 44.25,
+          "hard_sr_percent": 24.5,
+          "overall_sr_percent": 34.38
+        },
+        {
+          "parameter": "W_tau",
+          "tested": 1,
+          "easy_sr_percent": 47.38,
+          "hard_sr_percent": 24.75,
+          "overall_sr_percent": 36.06
+        },
+        {
+          "parameter": "W_tau",
+          "tested": 5,
+          "easy_sr_percent": 46.38,
+          "hard_sr_percent": 23.88,
+          "overall_sr_percent": 35.13
+        },
+        {
+          "parameter": "joint_penalty",
+          "tested": 2,
+          "easy_sr_percent": 46.63,
+          "hard_sr_percent": 23.63,
+          "overall_sr_percent": 35.13
+        },
+        {
+          "parameter": "joint_penalty",
+          "tested": 8,
+          "easy_sr_percent": 46.25,
+          "hard_sr_percent": 24.88,
+          "overall_sr_percent": 35.56
+        }
+      ]
+    }
+  }
+}

@@ -100,7 +100,7 @@ installation's device setup, calibration and task-specific checkpoints.
 
 ## 📦 Data and Checkpoints
 
-Find model weights at [Niugan/ChunkTrust](https://huggingface.co/Niugan/ChunkTrust). Task splits and evaluation manifests are in `configs/`, with recorded results in `results/`.
+Find model weights at [Niugan/ChunkTrust](https://huggingface.co/Niugan/ChunkTrust). Task splits and evaluation manifests are in `configs/`, with manuscript-reported aggregate references in `results/`.
 
 Training data for the simulation experiments come from [**RoboTwin 2.0**](https://github.com/RoboTwin-Platform/RoboTwin) and [**RoboCasa GR1 Tabletop**](https://github.com/robocasa/robocasa-gr1-tabletop-tasks). The QHA protocols below use RoboTwin 2.0 clean50 demonstrations.
 
@@ -188,13 +188,13 @@ bash scripts/eval_qha_heldout_manifest.sh \
 
 Place the matching base under `policy/pi05_horizon/checkpoints/pi05_base_aloha_robotwin_full/pi05_place_bread_basket_clean50/20000/`. Remove `--dry-run` to run the 100-episode manifest. Use `--method ahs_only` for AHS on the same task, base checkpoint and episode seeds. For Hard, change both `--setting` and the manifest filename to `demo_randomized`.
 
-**Recorded results:** recompute the released outcome summaries from the repository root:
+**Paper results:** export the manuscript-reported aggregates from the repository root:
 
 ```bash
-python scripts/summarize_results.py --output outputs/recomputed_summary.json
+python scripts/summarize_results.py --output outputs/paper_summary.json
 ```
 
-See the [evaluation guide](docs/evaluation.md) for RoboCasa GR1 Tabletop and RTC latency evaluations.
+The export is labeled `paper_reported_aggregate` and identifies its source tables and manuscript hash. Episode outcome files are not included in this result reference. To summarize your own runs, pass `--episodes /path/to/episodes.csv`; those outputs are labeled `episode_recomputed`. See the [result reference](results/README.md) and [evaluation guide](docs/evaluation.md).
 
 ## 🗂️ Repository Structure
 
@@ -205,7 +205,7 @@ configs/        Frozen task, seed and protocol manifests
 scripts/        Backend setup, model download, training smoke checks and evaluation
 third_party/    Pinned upstreams, source overlays, provenance and licenses
 environments/   Backend environment specifications
-results/        Recorded outcomes, source hashes and recomputed summaries
+results/        Manuscript tables, aggregate reference values and source metadata
 tests/          Numerical equivalence, reset and resume checks
 docs/           Training, evaluation, integration and reproduction status
 ```

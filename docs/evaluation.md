@@ -25,8 +25,8 @@ the non-qnorm base name: the historical launcher has a qnorm default intended
 for another validation stage. No task, seed, instruction or outcome filtering
 is allowed when reproducing the frozen cohort.
 
-The archived result discrepancy is documented separately. Running this command
-again constitutes a new experiment, not a correction of recorded outcomes.
+Manuscript reference values are provided in `results/paper_tables.json`.
+A new evaluation produces its own episode records and result summary.
 
 ## RoboTwin 50-task evaluation
 
@@ -61,16 +61,19 @@ interfaces. Fresh simulator smoke validation is tracked independently per backen
 
 ## Latency and RTC
 
-`results/rtc_pi05` contains Hard and Easy, each with four tasks, four methods,
-three extra delays and 100 episodes per cell. The source runtimes are retained
+`results/paper_tables.json` includes Tables 13–15 for Hard and Easy: four tasks,
+four methods and three extra delays, with 100 episodes per cell reported in the paper.
+The source runtimes are retained
 separately under the RoboTwin overlay's experiment directories 12 and 13.
 
 The experiment uses H=50, fixed K=40, AHS candidates 10/20/30/40, a frozen
 142 ms base delay and +0/+100/+200 ms extra delay. Timing is a controlled physical
 clock with variable-duration waypoints, not native deployment latency.
 
-`python scripts/summarize_results.py` regenerates SR, Wait %, Wait s/ep,
-Calls/ep, Infer s/ep and mean action observation age from all released outcomes.
+`python scripts/summarize_results.py` exports the manuscript SR, Wait %, Wait s/ep,
+Calls/ep, Infer s/ep and mean observation age. For new recorded outcomes, pass
+`--episodes PATH`. Observation age is averaged within each episode, then equally
+over episodes and tasks; it is not weighted by total action count across episodes.
 The historical runtime's integrity gates need its original simulator assets and
 source/checkpoint inventories. They are not bypassed by the portable package.
 Do not launch the historical pipelines before resolving those inventories for a

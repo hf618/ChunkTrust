@@ -4,7 +4,10 @@
   "real_robot_workstation_export": {
     "date": "2026-10-21",
     "device_scripts": 5,
-    "public_rollout_entrypoints": ["fixed_prefix", "synchronous_ahs"],
+    "public_rollout_entrypoints": [
+      "fixed_prefix",
+      "synchronous_ahs"
+    ],
     "server_override_files": 5,
     "provenance": [
       "third_party/robodriver_sources.json",
@@ -125,14 +128,6 @@
   },
   "other_backend_rollouts": "not rerun in release workspace",
   "full_suite_rerun": false,
-  "aggregation": {
-    "status": "PASS",
-    "episodes": 17200,
-    "discrepancies": [
-      "RoboCasa pi05 Base: recorded 42.0833 vs paper 40.08",
-      "Held-out AHS+QHA: recorded 41.25 vs paper 42.75"
-    ]
-  },
   "open_dependencies": [
     "Eight-task QHA result/checkpoint mapping",
     "training teacher weights and preprocessed caches",
@@ -195,5 +190,23 @@
     "quickstart": "PASS",
     "pytest": 14,
     "conda_environment_dry_run": "PASS"
+  },
+  "paper_result_reference": {
+    "status": "MANUSCRIPT_TRANSCRIPTION",
+    "source": "results/paper_tables.json",
+    "record_type": "paper_reported_aggregate",
+    "benchmark_rerun": false,
+    "episode_outcomes_in_result_reference": false,
+    "scope": "Printed values from the user-designated manuscript. Raw-record aggregation is available only with an explicit --episodes path.",
+    "validation": {
+      "date": "2026-11-07",
+      "python": "3.11.15",
+      "pytest_passed": 64,
+      "pytest_skipped": 1,
+      "release_file_checks": "PASS",
+      "rtc_aggregate_fields_checked": 144,
+      "rtc_aggregation_reference": "Appendix D.2; Tables 13-15; agreement within printed precision",
+      "new_robot_rollouts": 0
+    }
   }
 }

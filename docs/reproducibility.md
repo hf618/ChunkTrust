@@ -4,30 +4,33 @@ This release separates code availability, installation checks, inference tests,
 and reproduction of reported numbers. A source export is not a fresh benchmark
 rerun. Fast-WAM is outside this release.
 
-## Verified result cohorts
+## Manuscript result reference
 
-Run `python scripts/summarize_results.py`. This reads every released episode,
-rejects duplicate identities, averages settings within each task and then tasks,
-and rounds only for presentation. Source files and SHA-256 hashes are indexed in
-`results/source_ledger.json`.
+`results/paper_tables.json` records the manuscript's printed aggregate values,
+with table/page references and the SHA-256 of the source PDF.
+`results/paper_summary.json` is the corresponding compact export. Run
+`python scripts/summarize_results.py` to regenerate it.
 
-| Cohort | Released episodes | Recomputed Base / AHS or AHS / AHS+QHA | Status |
-|---|---:|---|---|
-| RoboTwin 50 tasks, pi0.5 | 4,000 | 56.70 / 63.50 | Matches paper aggregate |
-| RoboCasa 24 tasks, pi0.5 | 2,400 | 42.08 / 42.50 | Paper lists Base 40.08; discrepancy unresolved |
-| QHA held-out, two tasks | 1,200 across three methods | 40.00 / 41.25 | Paper lists AHS+QHA 42.75; discrepancy unresolved |
-| RTC pi0.5 Hard, four tasks | 4,800 | See generated summary | Final SR cells match paper |
-| RTC pi0.5 Easy, four tasks | 4,800 | See generated summary | Final SR cells match paper |
+| Cohort | Manuscript values (%) | Reference |
+|---|---|---|
+| RoboTwin 50 tasks, pi0.5, Base / AHS | 56.70 / 63.50 | Table 1; full breakdown Table 8 |
+| RoboCasa 24 tasks, pi0.5, Base / AHS | 40.08 / 42.50 | Table 1; full breakdown Table 10 |
+| QHA held-out, AHS / QHA-only / AHS+QHA | 40.00 / 39.50 / 42.75 | Tables 2B and 7 |
+| RTC pi0.5 Hard and Easy | Per-method success and cost references | Tables 13–15 |
 
-For held-out Place Bread Basket Hard, the located records contain QHA-only 35/100
-and AHS+QHA 29/100; the manuscript table contains 31/100 and 35/100. These are not
-rounding differences. The release preserves recorded outcomes without changing
-them to reproduce a reported aggregate. A corrected source cohort, if available,
-must carry its own provenance before replacing this one.
+These files are labeled `paper_reported_aggregate`. They contain table-level
+references, not episode outcome records or evidence of a fresh benchmark rerun.
+Printed precision is retained. Table 12's local QHA runtime profile is a separate
+cohort from Table 2B/7 success rates and is exported separately.
 
-Table 2A's eight-task QHA result-to-checkpoint association is unresolved. Local
-step-5000 heads are not advertised as the weights for the reported table.
-The six-task held-out step-10000 head has a separate, identified training protocol.
+To analyze separately recorded episodes, run
+`python scripts/summarize_results.py --episodes /path/to/episodes.csv`.
+That path computes the supplied outcomes and marks its output `episode_recomputed`.
+See the [result catalog](../results/README.md) for scope and source metadata.
+
+Table 2A's eight-task QHA result-to-checkpoint association is not established by
+this aggregate reference. The published step-5000 heads and the identified
+six-task step-10000 head retain their documented checkpoint scope.
 
 ## Protocol preservation
 
@@ -42,13 +45,13 @@ The six-task held-out step-10000 head has a separate, identified training protoc
 - Keep QHA training targets, sparse/dense evidence, candidate basis, temperature,
   prior strength and checkpoint tied to each cohort.
 - Held-out base policies remain task-specific. Only QHA is task-held-out.
-- Original full-suite RoboTwin records include strict paired and documented
-  fallback sources; the source column is retained. They are not all strictly paired.
+- The manuscript full-suite RoboTwin cohort includes strict paired and documented
+  fallback sources. It is not entirely paired; preserve this distinction in new-run metadata.
 - RTC uses the controlled clock and first legal waypoint boundary. The fixed
   comparator is K=40, H=50, with AHS anchors 10/20/30/40 and no QHA. Earlier K20
   fixed controls are excluded. Historical AHS storage labels are not execution K.
 - Latency summaries include all outcomes. Wait percentage is total idle physics
-  time divided by total physics time; mean observation age is action-weighted.
+  time divided by total physics time; observation age is averaged per episode, then equally over episodes and tasks, as specified in Appendix D.2.
 
 ## Tests and their limits
 

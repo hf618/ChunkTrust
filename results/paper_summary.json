@@ -1,0 +1,489 @@
+{
+  "schema_version": 1,
+  "record_type": "paper_reported_aggregate",
+  "source": {
+    "filename": "21142_ChunkTrust_Adapting_Exec.pdf",
+    "sha256": "19d3e92d9c19ba55a8b445d4bb1f02087e91ebce5892704704f34d4e5c9f5401",
+    "authority": "User-designated manuscript; main-text results take precedence.",
+    "upstream_commit": "a9fd57412b3a19a0728cd726b0558dd89395fb84"
+  },
+  "notes": [
+    "Values are transcribed from manuscript tables/figure labels at printed precision.",
+    "These are aggregate references, not episode records or a new benchmark rerun.",
+    "Runtime and success cohorts are kept separate where the manuscript separates them."
+  ],
+  "cohorts": {
+    "robotwin50": [
+      {
+        "method": "base",
+        "sr_percent": 56.7,
+        "reported_episodes": 2000,
+        "tasks": 50,
+        "source_table": "table1"
+      },
+      {
+        "method": "ahs",
+        "sr_percent": 63.5,
+        "reported_episodes": 2000,
+        "tasks": 50,
+        "source_table": "table1"
+      }
+    ],
+    "robocasa_pi05": [
+      {
+        "method": "base",
+        "sr_percent": 40.08,
+        "reported_episodes": 1200,
+        "tasks": 24,
+        "source_table": "table1"
+      },
+      {
+        "method": "ahs",
+        "sr_percent": 42.5,
+        "reported_episodes": 1200,
+        "tasks": 24,
+        "source_table": "table1"
+      }
+    ],
+    "qha_heldout": [
+      {
+        "method": "ahs_only",
+        "sr_percent": 40,
+        "reported_episodes": 400,
+        "tasks": 2,
+        "source_table": "table7"
+      },
+      {
+        "method": "qha_only",
+        "sr_percent": 39.5,
+        "reported_episodes": 400,
+        "tasks": 2,
+        "source_table": "table7"
+      },
+      {
+        "method": "ahs_qha",
+        "sr_percent": 42.75,
+        "reported_episodes": 400,
+        "tasks": 2,
+        "source_table": "table7"
+      }
+    ],
+    "rtc_hard": [
+      {
+        "method": "sync_fixed",
+        "extra_ms": 0,
+        "reported_episodes": 400,
+        "tasks": 4,
+        "sr_percent": 19.5,
+        "wait_percent": 1.6,
+        "wait_s_ep": 1.853,
+        "calls_ep": 12.87,
+        "infer_s_ep": 5.14,
+        "observation_age_mean_s": 4.84,
+        "source_tables": [
+          "table13",
+          "table15"
+        ]
+      },
+      {
+        "method": "sync_fixed",
+        "extra_ms": 100,
+        "reported_episodes": 400,
+        "tasks": 4,
+        "sr_percent": 19.5,
+        "wait_percent": 2.72,
+        "wait_s_ep": 3.168,
+        "calls_ep": 12.99,
+        "infer_s_ep": 5.12,
+        "observation_age_mean_s": 4.89,
+        "source_tables": [
+          "table13",
+          "table15"
+        ]
+      },
+      {
+        "method": "sync_fixed",
+        "extra_ms": 200,
+        "reported_episodes": 400,
+        "tasks": 4,
+        "sr_percent": 19.25,
+        "wait_percent": 3.77,
+        "wait_s_ep": 4.432,
+        "calls_ep": 12.89,
+        "infer_s_ep": 5.04,
+        "observation_age_mean_s": 5.02,
+        "source_tables": [
+          "table13"
+        ]
+      },
+      {
+        "method": "sync_ahs",
+        "extra_ms": 0,
+        "reported_episodes": 400,
+        "tasks": 4,
+        "sr_percent": 26.25,
+        "wait_percent": 2.93,
+        "wait_s_ep": 3.244,
+        "calls_ep": 22.53,
+        "infer_s_ep": 8.37,
+        "observation_age_mean_s": 2.85,
+        "source_tables": [
+          "table13",
+          "table15"
+        ]
+      },
+      {
+        "method": "sync_ahs",
+        "extra_ms": 100,
+        "reported_episodes": 400,
+        "tasks": 4,
+        "sr_percent": 24.25,
+        "wait_percent": 4.85,
+        "wait_s_ep": 5.523,
+        "calls_ep": 22.64,
+        "infer_s_ep": 8.39,
+        "observation_age_mean_s": 2.93,
+        "source_tables": [
+          "table13",
+          "table15"
+        ]
+      },
+      {
+        "method": "sync_ahs",
+        "extra_ms": 200,
+        "reported_episodes": 400,
+        "tasks": 4,
+        "sr_percent": 23.75,
+        "wait_percent": 6.8,
+        "wait_s_ep": 7.893,
+        "calls_ep": 22.95,
+        "infer_s_ep": 8.59,
+        "observation_age_mean_s": 3.0,
+        "source_tables": [
+          "table13"
+        ]
+      },
+      {
+        "method": "rtc_fixed",
+        "extra_ms": 0,
+        "reported_episodes": 400,
+        "tasks": 4,
+        "sr_percent": 23.0,
+        "wait_percent": 0.13,
+        "wait_s_ep": 0.146,
+        "calls_ep": 12.84,
+        "infer_s_ep": 6.31,
+        "observation_age_mean_s": 4.99,
+        "source_tables": [
+          "table13",
+          "table15"
+        ]
+      },
+      {
+        "method": "rtc_fixed",
+        "extra_ms": 100,
+        "reported_episodes": 400,
+        "tasks": 4,
+        "sr_percent": 21.5,
+        "wait_percent": 0.22,
+        "wait_s_ep": 0.244,
+        "calls_ep": 13.34,
+        "infer_s_ep": 6.64,
+        "observation_age_mean_s": 4.84,
+        "source_tables": [
+          "table13",
+          "table15"
+        ]
+      },
+      {
+        "method": "rtc_fixed",
+        "extra_ms": 200,
+        "reported_episodes": 400,
+        "tasks": 4,
+        "sr_percent": 22.0,
+        "wait_percent": 0.31,
+        "wait_s_ep": 0.344,
+        "calls_ep": 13.32,
+        "infer_s_ep": 6.47,
+        "observation_age_mean_s": 4.92,
+        "source_tables": [
+          "table13"
+        ]
+      },
+      {
+        "method": "rtc_ahs",
+        "extra_ms": 0,
+        "reported_episodes": 400,
+        "tasks": 4,
+        "sr_percent": 26.5,
+        "wait_percent": 0.14,
+        "wait_s_ep": 0.147,
+        "calls_ep": 22.23,
+        "infer_s_ep": 9.83,
+        "observation_age_mean_s": 3.01,
+        "source_tables": [
+          "table13",
+          "table15"
+        ]
+      },
+      {
+        "method": "rtc_ahs",
+        "extra_ms": 100,
+        "reported_episodes": 400,
+        "tasks": 4,
+        "sr_percent": 25.75,
+        "wait_percent": 0.22,
+        "wait_s_ep": 0.244,
+        "calls_ep": 24.05,
+        "infer_s_ep": 10.49,
+        "observation_age_mean_s": 2.98,
+        "source_tables": [
+          "table13",
+          "table15"
+        ]
+      },
+      {
+        "method": "rtc_ahs",
+        "extra_ms": 200,
+        "reported_episodes": 400,
+        "tasks": 4,
+        "sr_percent": 26.75,
+        "wait_percent": 0.31,
+        "wait_s_ep": 0.344,
+        "calls_ep": 24.3,
+        "infer_s_ep": 10.62,
+        "observation_age_mean_s": 3.07,
+        "source_tables": [
+          "table13"
+        ]
+      }
+    ],
+    "rtc_easy": [
+      {
+        "method": "sync_fixed",
+        "extra_ms": 0,
+        "reported_episodes": 400,
+        "tasks": 4,
+        "sr_percent": 38.0,
+        "wait_percent": 1.67,
+        "wait_s_ep": 1.6,
+        "calls_ep": 11.11,
+        "infer_s_ep": 4.32,
+        "observation_age_mean_s": 4.93,
+        "source_tables": [
+          "table14",
+          "table15"
+        ]
+      },
+      {
+        "method": "sync_fixed",
+        "extra_ms": 100,
+        "reported_episodes": 400,
+        "tasks": 4,
+        "sr_percent": 35.5,
+        "wait_percent": 2.82,
+        "wait_s_ep": 2.755,
+        "calls_ep": 11.29,
+        "infer_s_ep": 4.37,
+        "observation_age_mean_s": 4.98,
+        "source_tables": [
+          "table14",
+          "table15"
+        ]
+      },
+      {
+        "method": "sync_fixed",
+        "extra_ms": 200,
+        "reported_episodes": 400,
+        "tasks": 4,
+        "sr_percent": 37.0,
+        "wait_percent": 3.9,
+        "wait_s_ep": 3.856,
+        "calls_ep": 11.21,
+        "infer_s_ep": 4.38,
+        "observation_age_mean_s": 5.12,
+        "source_tables": [
+          "table14"
+        ]
+      },
+      {
+        "method": "sync_ahs",
+        "extra_ms": 0,
+        "reported_episodes": 400,
+        "tasks": 4,
+        "sr_percent": 46.0,
+        "wait_percent": 2.87,
+        "wait_s_ep": 2.614,
+        "calls_ep": 18.15,
+        "infer_s_ep": 6.78,
+        "observation_age_mean_s": 3.01,
+        "source_tables": [
+          "table14",
+          "table15"
+        ]
+      },
+      {
+        "method": "sync_ahs",
+        "extra_ms": 100,
+        "reported_episodes": 400,
+        "tasks": 4,
+        "sr_percent": 46.25,
+        "wait_percent": 4.8,
+        "wait_s_ep": 4.384,
+        "calls_ep": 17.97,
+        "infer_s_ep": 6.6,
+        "observation_age_mean_s": 3.08,
+        "source_tables": [
+          "table14",
+          "table15"
+        ]
+      },
+      {
+        "method": "sync_ahs",
+        "extra_ms": 200,
+        "reported_episodes": 400,
+        "tasks": 4,
+        "sr_percent": 44.75,
+        "wait_percent": 6.63,
+        "wait_s_ep": 6.31,
+        "calls_ep": 18.35,
+        "infer_s_ep": 6.9,
+        "observation_age_mean_s": 3.16,
+        "source_tables": [
+          "table14"
+        ]
+      },
+      {
+        "method": "rtc_fixed",
+        "extra_ms": 0,
+        "reported_episodes": 400,
+        "tasks": 4,
+        "sr_percent": 38.75,
+        "wait_percent": 0.16,
+        "wait_s_ep": 0.147,
+        "calls_ep": 11.2,
+        "infer_s_ep": 5.38,
+        "observation_age_mean_s": 5.0,
+        "source_tables": [
+          "table14",
+          "table15"
+        ]
+      },
+      {
+        "method": "rtc_fixed",
+        "extra_ms": 100,
+        "reported_episodes": 400,
+        "tasks": 4,
+        "sr_percent": 40.25,
+        "wait_percent": 0.26,
+        "wait_s_ep": 0.244,
+        "calls_ep": 11.42,
+        "infer_s_ep": 5.45,
+        "observation_age_mean_s": 4.97,
+        "source_tables": [
+          "table14",
+          "table15"
+        ]
+      },
+      {
+        "method": "rtc_fixed",
+        "extra_ms": 200,
+        "reported_episodes": 400,
+        "tasks": 4,
+        "sr_percent": 39.0,
+        "wait_percent": 0.37,
+        "wait_s_ep": 0.344,
+        "calls_ep": 11.5,
+        "infer_s_ep": 5.57,
+        "observation_age_mean_s": 5.0,
+        "source_tables": [
+          "table14"
+        ]
+      },
+      {
+        "method": "rtc_ahs",
+        "extra_ms": 0,
+        "reported_episodes": 400,
+        "tasks": 4,
+        "sr_percent": 46.0,
+        "wait_percent": 0.16,
+        "wait_s_ep": 0.147,
+        "calls_ep": 17.86,
+        "infer_s_ep": 7.81,
+        "observation_age_mean_s": 3.24,
+        "source_tables": [
+          "table14",
+          "table15"
+        ]
+      },
+      {
+        "method": "rtc_ahs",
+        "extra_ms": 100,
+        "reported_episodes": 400,
+        "tasks": 4,
+        "sr_percent": 48.5,
+        "wait_percent": 0.28,
+        "wait_s_ep": 0.244,
+        "calls_ep": 18.73,
+        "infer_s_ep": 8.09,
+        "observation_age_mean_s": 3.12,
+        "source_tables": [
+          "table14",
+          "table15"
+        ]
+      },
+      {
+        "method": "rtc_ahs",
+        "extra_ms": 200,
+        "reported_episodes": 400,
+        "tasks": 4,
+        "sr_percent": 42.75,
+        "wait_percent": 0.37,
+        "wait_s_ep": 0.344,
+        "calls_ep": 20.32,
+        "infer_s_ep": 8.8,
+        "observation_age_mean_s": 3.18,
+        "source_tables": [
+          "table14"
+        ]
+      }
+    ],
+    "runtime_profiles": [
+      {
+        "cohort": "robotwin50",
+        "method": "base",
+        "calls_ep": 8,
+        "policy_infer_s_ep": 0.97,
+        "wall_s_ep": 38.19
+      },
+      {
+        "cohort": "robotwin50",
+        "method": "ahs",
+        "calls_ep": 14.5,
+        "policy_infer_s_ep": 1.55,
+        "wall_s_ep": 36.83
+      },
+      {
+        "cohort": "local_qha_runtime",
+        "method": "ahs_only",
+        "calls_ep": 33.77,
+        "policy_infer_s_ep": 3.29,
+        "wall_s_ep": 68.6
+      },
+      {
+        "cohort": "local_qha_runtime",
+        "method": "qha_only",
+        "calls_ep": 29.81,
+        "policy_infer_s_ep": 18.87,
+        "wall_s_ep": 81.53
+      },
+      {
+        "cohort": "local_qha_runtime",
+        "method": "ahs_qha",
+        "calls_ep": 31.43,
+        "policy_infer_s_ep": 19.88,
+        "wall_s_ep": 83.32
+      }
+    ]
+  }
+}

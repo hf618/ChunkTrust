@@ -71,4 +71,4 @@ Place Bread Basket Easy simulator episode passed in a newly prepared source
 checkout using the existing backend environment and simulator assets. Source overlays for other backends are
 included with pinned upstream commits, but an overlay alone is not a guarantee
 of end-to-end simulator reproduction. See `verification.json` for the exact
-checks performed and `reproducibility.md` for unresolved result provenance.
+checks performed and `reproducibility.md` for the scope of published result references and reproduction checks.
